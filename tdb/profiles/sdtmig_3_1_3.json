@@ -1,0 +1,306 @@
+{
+ "sdtmig": "3.1.3",
+ "sdtm": "1.3",
+ "source": "built-in (check against the published SDTMIG, or rebuild with tools/build_profiles.py)",
+ "datasets": {
+  "TS": [
+   {
+    "name": "STUDYID",
+    "label": "Study Identifier",
+    "core": "Req",
+    "type": "Char"
+   },
+   {
+    "name": "DOMAIN",
+    "label": "Domain Abbreviation",
+    "core": "Req",
+    "type": "Char"
+   },
+   {
+    "name": "TSSEQ",
+    "label": "Sequence Number",
+    "core": "Req",
+    "type": "Num"
+   },
+   {
+    "name": "TSGRPID",
+    "label": "Group ID",
+    "core": "Perm",
+    "type": "Char"
+   },
+   {
+    "name": "TSPARMCD",
+    "label": "Trial Summary Parameter Short Name",
+    "core": "Req",
+    "type": "Char"
+   },
+   {
+    "name": "TSPARM",
+    "label": "Trial Summary Parameter",
+    "core": "Req",
+    "type": "Char"
+   },
+   {
+    "name": "TSVAL",
+    "label": "Parameter Value",
+    "core": "Exp",
+    "type": "Char"
+   },
+   {
+    "name": "TSVAL1",
+    "label": "Parameter Value 1",
+    "core": "Perm",
+    "type": "Char"
+   },
+   {
+    "name": "TSVAL2",
+    "label": "Parameter Value 2",
+    "core": "Perm",
+    "type": "Char"
+   },
+   {
+    "name": "TSVAL3",
+    "label": "Parameter Value 3",
+    "core": "Perm",
+    "type": "Char"
+   },
+   {
+    "name": "TSVALNF",
+    "label": "Parameter Null Flavor",
+    "core": "Perm",
+    "type": "Char"
+   },
+   {
+    "name": "TSVALCD",
+    "label": "Parameter Value Code",
+    "core": "Exp",
+    "type": "Char"
+   },
+   {
+    "name": "TSVCDREF",
+    "label": "Name of the Reference Terminology",
+    "core": "Exp",
+    "type": "Char"
+   },
+   {
+    "name": "TSVCDVER",
+    "label": "Version of the Reference Terminology",
+    "core": "Exp",
+    "type": "Char"
+   }
+  ],
+  "TA": [
+   {
+    "name": "STUDYID",
+    "label": "Study Identifier",
+    "core": "Req",
+    "type": "Char"
+   },
+   {
+    "name": "DOMAIN",
+    "label": "Domain Abbreviation",
+    "core": "Req",
+    "type": "Char"
+   },
+   {
+    "name": "ARMCD",
+    "label": "Planned Arm Code",
+    "core": "Req",
+    "type": "Char"
+   },
+   {
+    "name": "ARM",
+    "label": "Description of Planned Arm",
+    "core": "Req",
+    "type": "Char"
+   },
+   {
+    "name": "TAETORD",
+    "label": "Planned Order of Element within Arm",
+    "core": "Req",
+    "type": "Num"
+   },
+   {
+    "name": "ETCD",
+    "label": "Element Code",
+    "core": "Req",
+    "type": "Char"
+   },
+   {
+    "name": "ELEMENT",
+    "label": "Description of Element",
+    "core": "Perm",
+    "type": "Char"
+   },
+   {
+    "name": "TABRANCH",
+    "label": "Branch",
+    "core": "Exp",
+    "type": "Char"
+   },
+   {
+    "name": "TATRANS",
+    "label": "Transition Rule",
+    "core": "Exp",
+    "type": "Char"
+   },
+   {
+    "name": "EPOCH",
+    "label": "Epoch",
+    "core": "Req",
+    "type": "Char"
+   }
+  ],
+  "TE": [
+   {
+    "name": "STUDYID",
+    "label": "Study Identifier",
+    "core": "Req",
+    "type": "Char"
+   },
+   {
+    "name": "DOMAIN",
+    "label": "Domain Abbreviation",
+    "core": "Req",
+    "type": "Char"
+   },
+   {
+    "name": "ETCD",
+    "label": "Element Code",
+    "core": "Req",
+    "type": "Char"
+   },
+   {
+    "name": "ELEMENT",
+    "label": "Description of Element",
+    "core": "Req",
+    "type": "Char"
+   },
+   {
+    "name": "TESTRL",
+    "label": "Rule for Start of Element",
+    "core": "Req",
+    "type": "Char"
+   },
+   {
+    "name": "TEENRL",
+    "label": "Rule for End of Element",
+    "core": "Perm",
+    "type": "Char"
+   },
+   {
+    "name": "TEDUR",
+    "label": "Planned Duration of Element",
+    "core": "Perm",
+    "type": "Char"
+   }
+  ],
+  "TV": [
+   {
+    "name": "STUDYID",
+    "label": "Study Identifier",
+    "core": "Req",
+    "type": "Char"
+   },
+   {
+    "name": "DOMAIN",
+    "label": "Domain Abbreviation",
+    "core": "Req",
+    "type": "Char"
+   },
+   {
+    "name": "VISITNUM",
+    "label": "Visit Number",
+    "core": "Req",
+    "type": "Num"
+   },
+   {
+    "name": "VISIT",
+    "label": "Visit Name",
+    "core": "Perm",
+    "type": "Char"
+   },
+   {
+    "name": "VISITDY",
+    "label": "Planned Study Day of Visit",
+    "core": "Perm",
+    "type": "Num"
+   },
+   {
+    "name": "ARMCD",
+    "label": "Planned Arm Code",
+    "core": "Exp",
+    "type": "Char"
+   },
+   {
+    "name": "ARM",
+    "label": "Description of Planned Arm",
+    "core": "Perm",
+    "type": "Char"
+   },
+   {
+    "name": "TVSTRL",
+    "label": "Visit Start Rule",
+    "core": "Req",
+    "type": "Char"
+   },
+   {
+    "name": "TVENRL",
+    "label": "Visit End Rule",
+    "core": "Perm",
+    "type": "Char"
+   }
+  ],
+  "TI": [
+   {
+    "name": "STUDYID",
+    "label": "Study Identifier",
+    "core": "Req",
+    "type": "Char"
+   },
+   {
+    "name": "DOMAIN",
+    "label": "Domain Abbreviation",
+    "core": "Req",
+    "type": "Char"
+   },
+   {
+    "name": "IETESTCD",
+    "label": "Incl/Excl Criterion Short Name",
+    "core": "Req",
+    "type": "Char"
+   },
+   {
+    "name": "IETEST",
+    "label": "Inclusion/Exclusion Criterion",
+    "core": "Req",
+    "type": "Char"
+   },
+   {
+    "name": "IECAT",
+    "label": "Inclusion/Exclusion Category",
+    "core": "Req",
+    "type": "Char"
+   },
+   {
+    "name": "IESCAT",
+    "label": "Inclusion/Exclusion Subcategory",
+    "core": "Perm",
+    "type": "Char"
+   },
+   {
+    "name": "TIRL",
+    "label": "Inclusion/Exclusion Criterion Rules",
+    "core": "Perm",
+    "type": "Char"
+   },
+   {
+    "name": "TIVERS",
+    "label": "Protocol Criteria Versions",
+    "core": "Perm",
+    "type": "Char"
+   }
+  ]
+ },
+ "other_trial_design": []
+}

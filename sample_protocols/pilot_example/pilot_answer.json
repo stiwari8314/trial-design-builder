@@ -1,0 +1,379 @@
+{
+ "studyid": "CDISCPILOT01",
+ "TS": [
+  {
+   "TSPARMCD": "TITLE",
+   "TSPARM": "Trial Title",
+   "TSVAL": "Safety and Efficacy of the Xanomeline Transdermal Therapeutic System (TTS) in Patients with Mild to Moderate Alzheimer's Disease",
+   "src": "Study title: Safety and Efficacy of the Xanomeline Transdermal Therapeutic System (TTS) in Patients with Mild to Moderate Alzheimer's Disease."
+  },
+  {
+   "TSPARMCD": "TPHASE",
+   "TSPARM": "Trial Phase Classification",
+   "TSVAL": "PHASE II TRIAL",
+   "src": "Phase: Phase II."
+  },
+  {
+   "TSPARMCD": "INDIC",
+   "TSPARM": "Trial Disease/Condition Indication",
+   "TSVAL": "Alzheimer's Disease",
+   "src": "Indication: Mild to moderate Alzheimer's disease."
+  },
+  {
+   "TSPARMCD": "TRT",
+   "TSPARM": "Investigational Therapy or Treatment",
+   "TSVAL": "XANOMELINE",
+   "src": "Investigational product: Xanomeline TTS."
+  },
+  {
+   "TSPARMCD": "STYPE",
+   "TSPARM": "Study Type",
+   "TSVAL": "INTERVENTIONAL",
+   "src": "This is a multicenter, randomized, double-blind, placebo-controlled, parallel-group study."
+  },
+  {
+   "TSPARMCD": "RANDOM",
+   "TSPARM": "Trial is Randomized",
+   "TSVAL": "Y",
+   "src": "This is a multicenter, randomized, double-blind, placebo-controlled, parallel-group study."
+  },
+  {
+   "TSPARMCD": "TBLIND",
+   "TSPARM": "Trial Blinding Schema",
+   "TSVAL": "DOUBLE-BLIND",
+   "src": "This is a multicenter, randomized, double-blind, placebo-controlled, parallel-group study."
+  },
+  {
+   "TSPARMCD": "TCNTRL",
+   "TSPARM": "Control Type",
+   "TSVAL": "PLACEBO",
+   "src": "This is a multicenter, randomized, double-blind, placebo-controlled, parallel-group study."
+  },
+  {
+   "TSPARMCD": "INTMODEL",
+   "TSPARM": "Intervention Model",
+   "TSVAL": "PARALLEL",
+   "src": "This is a multicenter, randomized, double-blind, placebo-controlled, parallel-group study."
+  },
+  {
+   "TSPARMCD": "NARMS",
+   "TSPARM": "Planned Number of Arms",
+   "TSVAL": "3",
+   "src": "After a screening period of up to 2 weeks, eligible patients will be randomized in a 1:1:1 ratio to one of three treatment arms: placebo, xanomeline TTS 54 mg, or xanomeline TTS 81 mg."
+  },
+  {
+   "TSPARMCD": "PLANSUB",
+   "TSPARM": "Planned Number of Subjects",
+   "TSVAL": "300",
+   "src": "Planned enrollment: Approximately 300 patients will be randomized at about 17 investigative sites."
+  },
+  {
+   "TSPARMCD": "ROUTE",
+   "TSPARM": "Route of Administration",
+   "TSVAL": "TRANSDERMAL",
+   "src": "Study drug is applied as a transdermal patch once daily."
+  },
+  {
+   "TSPARMCD": "DOSE",
+   "TSPARM": "Dose per Administration",
+   "TSVAL": "54",
+   "src": "one of three treatment arms: placebo, xanomeline TTS 54 mg, or xanomeline TTS 81 mg."
+  },
+  {
+   "TSPARMCD": "DOSE",
+   "TSPARM": "Dose per Administration",
+   "TSVAL": "81",
+   "src": "one of three treatment arms: placebo, xanomeline TTS 54 mg, or xanomeline TTS 81 mg."
+  },
+  {
+   "TSPARMCD": "DOSU",
+   "TSPARM": "Dose Units",
+   "TSVAL": "mg",
+   "src": "xanomeline TTS 54 mg, or xanomeline TTS 81 mg."
+  },
+  {
+   "TSPARMCD": "DOSFRQ",
+   "TSPARM": "Dosing Frequency",
+   "TSVAL": "QD",
+   "src": "Study drug is applied as a transdermal patch once daily."
+  },
+  {
+   "TSPARMCD": "LENGTH",
+   "TSPARM": "Trial Length",
+   "TSVAL": "P26W",
+   "src": "The double-blind treatment period lasts 26 weeks."
+  },
+  {
+   "TSPARMCD": "AGEMIN",
+   "TSPARM": "Planned Minimum Age of Subjects",
+   "TSVAL": "P50Y",
+   "src": "Males and postmenopausal females at least 50 years of age."
+  },
+  {
+   "TSPARMCD": "AGEMAX",
+   "TSPARM": "Planned Maximum Age of Subjects",
+   "TSVAL": "",
+   "TSVALNF": "PINF",
+   "src": ""
+  },
+  {
+   "TSPARMCD": "SEXPOP",
+   "TSPARM": "Sex of Participants",
+   "TSVAL": "BOTH",
+   "src": "Both male and female patients may enroll."
+  },
+  {
+   "TSPARMCD": "OBJPRIM",
+   "TSPARM": "Trial Primary Objective",
+   "TSVAL": "To determine whether xanomeline TTS improves cognition and global function compared with placebo, as measured by the ADAS-Cog (11) and the CIBIC+ at Week 24",
+   "src": "Primary objective: To determine whether xanomeline TTS improves cognition and global function compared with placebo, as measured by the ADAS-Cog (11) and the CIBIC+ at Week 24."
+  }
+ ],
+ "TA": [
+  {
+   "ARMCD": "Pbo",
+   "ARM": "Placebo",
+   "TAETORD": 1,
+   "ETCD": "SCRN",
+   "ELEMENT": "Screening",
+   "TABRANCH": "Randomized to Placebo",
+   "EPOCH": "SCREENING",
+   "src": "After a screening period of up to 2 weeks, eligible patients will be randomized in a 1:1:1 ratio"
+  },
+  {
+   "ARMCD": "Pbo",
+   "ARM": "Placebo",
+   "TAETORD": 2,
+   "ETCD": "PBO",
+   "ELEMENT": "Placebo",
+   "TABRANCH": "",
+   "EPOCH": "TREATMENT",
+   "src": "one of three treatment arms: placebo, xanomeline TTS 54 mg, or xanomeline TTS 81 mg."
+  },
+  {
+   "ARMCD": "Xan_Lo",
+   "ARM": "Xanomeline Low Dose",
+   "TAETORD": 1,
+   "ETCD": "SCRN",
+   "ELEMENT": "Screening",
+   "TABRANCH": "Randomized to Xanomeline Low Dose",
+   "EPOCH": "SCREENING",
+   "src": "After a screening period of up to 2 weeks, eligible patients will be randomized in a 1:1:1 ratio"
+  },
+  {
+   "ARMCD": "Xan_Lo",
+   "ARM": "Xanomeline Low Dose",
+   "TAETORD": 2,
+   "ETCD": "X54",
+   "ELEMENT": "Xanomeline 54 mg",
+   "TABRANCH": "",
+   "EPOCH": "TREATMENT",
+   "src": "one of three treatment arms: placebo, xanomeline TTS 54 mg, or xanomeline TTS 81 mg."
+  },
+  {
+   "ARMCD": "Xan_Hi",
+   "ARM": "Xanomeline High Dose",
+   "TAETORD": 1,
+   "ETCD": "SCRN",
+   "ELEMENT": "Screening",
+   "TABRANCH": "Randomized to Xanomeline High Dose",
+   "EPOCH": "SCREENING",
+   "src": "After a screening period of up to 2 weeks, eligible patients will be randomized in a 1:1:1 ratio"
+  },
+  {
+   "ARMCD": "Xan_Hi",
+   "ARM": "Xanomeline High Dose",
+   "TAETORD": 2,
+   "ETCD": "X54",
+   "ELEMENT": "Xanomeline 54 mg",
+   "TABRANCH": "",
+   "EPOCH": "TREATMENT",
+   "src": "Patients randomized to the 81 mg arm will receive 54 mg for the first 2 weeks and 81 mg from Week 2 through Week 26."
+  },
+  {
+   "ARMCD": "Xan_Hi",
+   "ARM": "Xanomeline High Dose",
+   "TAETORD": 3,
+   "ETCD": "X81",
+   "ELEMENT": "Xanomeline 81 mg",
+   "TABRANCH": "",
+   "EPOCH": "TREATMENT",
+   "src": "Patients randomized to the 81 mg arm will receive 54 mg for the first 2 weeks and 81 mg from Week 2 through Week 26."
+  }
+ ],
+ "TE": [
+  {
+   "ETCD": "SCRN",
+   "ELEMENT": "Screening",
+   "TESTRL": "Informed consent",
+   "TEENRL": "Up to 2 weeks after start of Element",
+   "TEDUR": "",
+   "src": "After a screening period of up to 2 weeks"
+  },
+  {
+   "ETCD": "PBO",
+   "ELEMENT": "Placebo",
+   "TESTRL": "First dose of placebo",
+   "TEENRL": "26 weeks after start of Element",
+   "TEDUR": "P26W",
+   "src": "The double-blind treatment period lasts 26 weeks."
+  },
+  {
+   "ETCD": "X54",
+   "ELEMENT": "Xanomeline 54 mg",
+   "TESTRL": "First dose of xanomeline 54 mg",
+   "TEENRL": "26 weeks after start of Element, or at Week 2 for the 81 mg arm",
+   "TEDUR": "",
+   "src": "Patients randomized to the 81 mg arm will receive 54 mg for the first 2 weeks and 81 mg from Week 2 through Week 26."
+  },
+  {
+   "ETCD": "X81",
+   "ELEMENT": "Xanomeline 81 mg",
+   "TESTRL": "First dose of xanomeline 81 mg",
+   "TEENRL": "24 weeks after start of Element",
+   "TEDUR": "P24W",
+   "src": "81 mg from Week 2 through Week 26."
+  }
+ ],
+ "TV": [
+  {
+   "VISITNUM": 1,
+   "VISIT": "SCREENING",
+   "VISITDY": -14,
+   "TVSTRL": "Up to 14 days before Baseline",
+   "src": "Visit 1, Screening: Day -14 to Day -1."
+  },
+  {
+   "VISITNUM": 2,
+   "VISIT": "BASELINE",
+   "VISITDY": 1,
+   "TVSTRL": "Day of first dose",
+   "src": "Visit 2, Baseline: Day 1 (first dose)."
+  },
+  {
+   "VISITNUM": 3,
+   "VISIT": "WEEK 2",
+   "VISITDY": 15,
+   "TVSTRL": "Day 15 \u00b1 3 days",
+   "src": "Visit 3, Week 2: Day 15 (\u00b13 days)."
+  },
+  {
+   "VISITNUM": 4,
+   "VISIT": "WEEK 4",
+   "VISITDY": 29,
+   "TVSTRL": "Day 29 \u00b1 3 days",
+   "src": "Visit 4, Week 4: Day 29 (\u00b13 days)."
+  },
+  {
+   "VISITNUM": 5,
+   "VISIT": "WEEK 6",
+   "VISITDY": 43,
+   "TVSTRL": "Day 43 \u00b1 3 days",
+   "src": "Visit 5, Week 6: Day 43 (\u00b13 days)."
+  },
+  {
+   "VISITNUM": 6,
+   "VISIT": "WEEK 8",
+   "VISITDY": 57,
+   "TVSTRL": "Day 57 \u00b1 3 days",
+   "src": "Visit 6, Week 8: Day 57 (\u00b13 days)."
+  },
+  {
+   "VISITNUM": 7,
+   "VISIT": "WEEK 12",
+   "VISITDY": 85,
+   "TVSTRL": "Day 85 \u00b1 3 days",
+   "src": "Visit 7, Week 12: Day 85 (\u00b13 days)."
+  },
+  {
+   "VISITNUM": 8,
+   "VISIT": "WEEK 16",
+   "VISITDY": 113,
+   "TVSTRL": "Day 113 \u00b1 3 days",
+   "src": "Visit 8, Week 16: Day 113 (\u00b13 days)."
+  },
+  {
+   "VISITNUM": 9,
+   "VISIT": "WEEK 20",
+   "VISITDY": 141,
+   "TVSTRL": "Day 141 \u00b1 3 days",
+   "src": "Visit 9, Week 20: Day 141 (\u00b13 days)."
+  },
+  {
+   "VISITNUM": 10,
+   "VISIT": "WEEK 24",
+   "VISITDY": 169,
+   "TVSTRL": "Day 169 \u00b1 3 days",
+   "src": "Visit 10, Week 24: Day 169 (\u00b13 days)."
+  },
+  {
+   "VISITNUM": 11,
+   "VISIT": "WEEK 26",
+   "VISITDY": 183,
+   "TVSTRL": "Day 183 \u00b1 3 days; end of treatment",
+   "src": "Visit 11, Week 26: Day 183 (\u00b13 days), end of treatment."
+  }
+ ],
+ "TI": [
+  {
+   "IETESTCD": "INCL01",
+   "IETEST": "Males and postmenopausal females at least 50 years of age",
+   "IECAT": "INCLUSION",
+   "src": "Males and postmenopausal females at least 50 years of age."
+  },
+  {
+   "IETESTCD": "INCL02",
+   "IETEST": "Diagnosis of probable Alzheimer's disease according to NINCDS/ADRDA criteria",
+   "IECAT": "INCLUSION",
+   "src": "Diagnosis of probable Alzheimer's disease according to NINCDS/ADRDA criteria."
+  },
+  {
+   "IETESTCD": "INCL03",
+   "IETEST": "Mini-Mental State Examination (MMSE) score of 10 to 23 at screening",
+   "IECAT": "INCLUSION",
+   "src": "Mini-Mental State Examination (MMSE) score of 10 to 23 at screening."
+  },
+  {
+   "IETESTCD": "INCL04",
+   "IETEST": "Hachinski Ischemic Score of 4 or less",
+   "IECAT": "INCLUSION",
+   "src": "Hachinski Ischemic Score of 4 or less."
+  },
+  {
+   "IETESTCD": "INCL05",
+   "IETEST": "CNS imaging (CT or MRI) within the past year compatible with Alzheimer's disease",
+   "IECAT": "INCLUSION",
+   "src": "CNS imaging (CT or MRI) within the past year compatible with Alzheimer's disease."
+  },
+  {
+   "IETESTCD": "INCL06",
+   "IETEST": "A reliable caregiver who will accompany the patient to study visits",
+   "IECAT": "INCLUSION",
+   "src": "A reliable caregiver who will accompany the patient to study visits."
+  },
+  {
+   "IETESTCD": "EXCL01",
+   "IETEST": "Previous participation in a xanomeline study",
+   "IECAT": "EXCLUSION",
+   "src": "Previous participation in a xanomeline study."
+  },
+  {
+   "IETESTCD": "EXCL02",
+   "IETEST": "Serious illness that could prevent completion of the study",
+   "IECAT": "EXCLUSION",
+   "src": "Serious illness that could prevent completion of the study."
+  },
+  {
+   "IETESTCD": "EXCL03",
+   "IETEST": "Use of cholinesterase inhibitors within 30 days before screening",
+   "IECAT": "EXCLUSION",
+   "src": "Use of cholinesterase inhibitors within 30 days before screening."
+  },
+  {
+   "IETESTCD": "EXCL04",
+   "IETEST": "History of skin conditions that could interfere with patch application or assessment",
+   "IECAT": "EXCLUSION",
+   "src": "History of skin conditions that could interfere with patch application or assessment."
+  }
+ ]
+}

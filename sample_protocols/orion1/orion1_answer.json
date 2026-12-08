@@ -1,0 +1,1048 @@
+{
+ "studyid": "MDCO-PCS-15-01",
+ "TS": [
+  {
+   "TSPARMCD": "TITLE",
+   "TSPARM": "Trial Title",
+   "TSVAL": "A placebo-controlled, double-blind, randomized trial to compare the effect of different doses of ALN-PCSSC given as single or multiple subcutaneous injections in subjects with high cardiovascular risk and elevated low-density lipoprotein cholesterol (LDL-C)",
+   "TSVALNF": "",
+   "src": "Title of Study: A placebo-controlled, double-blind, randomized trial to compare the effect of different doses of"
+  },
+  {
+   "TSPARMCD": "TPHASE",
+   "TSPARM": "Trial Phase Classification",
+   "TSVAL": "PHASE II TRIAL",
+   "TSVALNF": "",
+   "src": "Phase of Development: II"
+  },
+  {
+   "TSPARMCD": "STYPE",
+   "TSPARM": "Study Type",
+   "TSVAL": "INTERVENTIONAL",
+   "TSVALNF": "",
+   "src": "This study will be a Phase II, placebo-controlled, double-blind, randomized trial in subjects with"
+  },
+  {
+   "TSPARMCD": "INDIC",
+   "TSPARM": "Trial Disease/Condition Indication",
+   "TSVAL": "Elevated LDL-C in patients with ASCVD or ASCVD-risk equivalents",
+   "TSVALNF": "",
+   "src": "with atherosclerotic cardiovascular disease (ASCVD) or ASCVD-risk equivalents (eg, diabetes and familial"
+  },
+  {
+   "TSPARMCD": "TRT",
+   "TSPARM": "Investigational Therapy or Treatment",
+   "TSVAL": "ALN-PCSSC",
+   "TSVALNF": "",
+   "src": "Name of Finished Product: ALN-PCSSC"
+  },
+  {
+   "TSPARMCD": "RANDOM",
+   "TSPARM": "Trial is Randomized",
+   "TSVAL": "Y",
+   "TSVALNF": "",
+   "src": "This study will be a Phase II, placebo-controlled, double-blind, randomized trial in subjects with"
+  },
+  {
+   "TSPARMCD": "TBLIND",
+   "TSPARM": "Trial Blinding Schema",
+   "TSVAL": "DOUBLE BLIND",
+   "TSVALNF": "",
+   "src": "This study will be a Phase II, placebo-controlled, double-blind, randomized trial in subjects with"
+  },
+  {
+   "TSPARMCD": "TCNTRL",
+   "TSPARM": "Control Type",
+   "TSVAL": "PLACEBO",
+   "TSVALNF": "",
+   "src": "This study will be a Phase II, placebo-controlled, double-blind, randomized trial in subjects with"
+  },
+  {
+   "TSPARMCD": "INTMODEL",
+   "TSPARM": "Intervention Model",
+   "TSVAL": "PARALLEL",
+   "TSVALNF": "",
+   "src": "Subjects will be screened and 480 eligible subjects will be randomized: 60 subjects per each of six"
+  },
+  {
+   "TSPARMCD": "NARMS",
+   "TSPARM": "Planned Number of Arms",
+   "TSVAL": "12",
+   "TSVALNF": "",
+   "src": "ALN-PCSSC dose groups plus 120 subjects total across the placebo groups (20 subjects each to match each of the"
+  },
+  {
+   "TSPARMCD": "PLANSUB",
+   "TSPARM": "Planned Number of Subjects",
+   "TSVAL": "480",
+   "TSVALNF": "",
+   "src": "Number of Subjects: 480 planned; at least 400 evaluable"
+  },
+  {
+   "TSPARMCD": "AGEMIN",
+   "TSPARM": "Planned Minimum Age of Subjects",
+   "TSVAL": "P18Y",
+   "TSVALNF": "",
+   "src": "1. Male or female subjects ≥18 years of age."
+  },
+  {
+   "TSPARMCD": "AGEMAX",
+   "TSPARM": "Planned Maximum Age of Subjects",
+   "TSVAL": "",
+   "TSVALNF": "PINF",
+   "src": ""
+  },
+  {
+   "TSPARMCD": "SEXPOP",
+   "TSPARM": "Sex of Participants",
+   "TSVAL": "BOTH",
+   "TSVALNF": "",
+   "src": "1. Male or female subjects ≥18 years of age."
+  },
+  {
+   "TSPARMCD": "LENGTH",
+   "TSPARM": "Trial Length",
+   "TSVAL": "P224D",
+   "TSVALNF": "",
+   "src": "The expected duration of the subjects’ involvement in the study will be approximately 224 days,"
+  },
+  {
+   "TSPARMCD": "OBJPRIM",
+   "TSPARM": "Trial Primary Objective",
+   "TSVAL": "To evaluate the effect of ALN-PCSSC treatment on LDL-C levels at Day 180",
+   "TSVALNF": "",
+   "src": "To evaluate the effect of ALN-PCSSC treatment on LDL-C levels at Day 180."
+  },
+  {
+   "TSPARMCD": "ROUTE",
+   "TSPARM": "Route of Administration",
+   "TSVAL": "SUBCUTANEOUS",
+   "TSVALNF": "",
+   "src": "administered by subcutaneous (SC) injection as a formulation of"
+  },
+  {
+   "TSPARMCD": "DOSE",
+   "TSPARM": "Dose per Administration",
+   "TSVAL": "100",
+   "TSVALNF": "",
+   "src": "200 mg, or 300 mg) on Day 1 and Day 90."
+  },
+  {
+   "TSPARMCD": "DOSE",
+   "TSPARM": "Dose per Administration",
+   "TSVAL": "200",
+   "TSVALNF": "",
+   "src": "injection (doses: 200 mg, 300 mg), or two injections (dose: 500 mg) on Day 1 or two SC injections (doses: 100 mg,"
+  },
+  {
+   "TSPARMCD": "DOSE",
+   "TSPARM": "Dose per Administration",
+   "TSVAL": "300",
+   "TSVALNF": "",
+   "src": "injection (doses: 200 mg, 300 mg), or two injections (dose: 500 mg) on Day 1 or two SC injections (doses: 100 mg,"
+  },
+  {
+   "TSPARMCD": "DOSE",
+   "TSPARM": "Dose per Administration",
+   "TSVAL": "500",
+   "TSVALNF": "",
+   "src": "two injections (dose: 500 mg) on Day 1"
+  },
+  {
+   "TSPARMCD": "DOSU",
+   "TSPARM": "Dose Units",
+   "TSVAL": "mg",
+   "TSVALNF": "",
+   "src": "injection (doses: 200 mg, 300 mg)"
+  },
+  {
+   "TSPARMCD": "OBJSEC",
+   "TSPARM": "Trial Secondary Objective",
+   "TSVAL": "To evaluate the effect of ALN-PCSSC on LDL-C levels at Day 90",
+   "TSVALNF": "",
+   "src": "The secondary objectives of this study are to evaluate the effect of ALN-PCSSC on the"
+  },
+  {
+   "TSPARMCD": "TTYPE",
+   "TSPARM": "Trial Type",
+   "TSVAL": "DOSE RESPONSE",
+   "TSVALNF": "",
+   "src": "Title of Study: A placebo-controlled, double-blind, randomized trial to compare the effect of different doses of"
+  },
+  {
+   "TSPARMCD": "INTTYPE",
+   "TSPARM": "Intervention Type",
+   "TSVAL": "DRUG",
+   "TSVALNF": "",
+   "src": "Name of Finished Product: ALN-PCSSC"
+  },
+  {
+   "TSPARMCD": "COMPTRT",
+   "TSPARM": "Comparative Treatment Name",
+   "TSVAL": "PLACEBO",
+   "TSVALNF": "",
+   "src": "This study will be a Phase II, placebo-controlled, double-blind, randomized trial in subjects with"
+  },
+  {
+   "TSPARMCD": "HLTSUBJI",
+   "TSPARM": "Healthy Subject Indicator",
+   "TSVAL": "N",
+   "TSVALNF": "",
+   "src": "with atherosclerotic cardiovascular disease (ASCVD) or ASCVD-risk equivalents (eg, diabetes and familial"
+  },
+  {
+   "TSPARMCD": "SPONSOR",
+   "TSPARM": "Clinical Study Sponsor",
+   "TSVAL": "The Medicines Company",
+   "TSVALNF": "",
+   "src": "Name of Sponsor/Company: The Medicines Company"
+  }
+ ],
+ "TA": [
+  {
+   "ARMCD": "PBO200SD",
+   "ARM": "Placebo for 200 mg, single dose",
+   "TAETORD": 1,
+   "ETCD": "SCRN",
+   "ELEMENT": "Screening",
+   "TABRANCH": "Randomized to Placebo for 200 mg, single dose",
+   "TATRANS": "",
+   "EPOCH": "SCREENING",
+   "src": "Screening: Day -14 to -1"
+  },
+  {
+   "ARMCD": "PBO200SD",
+   "ARM": "Placebo for 200 mg, single dose",
+   "TAETORD": 2,
+   "ETCD": "PBOSD",
+   "ELEMENT": "Placebo, Day 1",
+   "TABRANCH": "",
+   "TATRANS": "",
+   "EPOCH": "TREATMENT",
+   "src": "Placebo for 200 mg 20 1.0"
+  },
+  {
+   "ARMCD": "PBO200SD",
+   "ARM": "Placebo for 200 mg, single dose",
+   "TAETORD": 3,
+   "ETCD": "FUSD",
+   "ELEMENT": "Follow-up after single dose",
+   "TABRANCH": "",
+   "TATRANS": "",
+   "EPOCH": "FOLLOW-UP",
+   "src": "Follow-up: Days 2 to 210; EOS on Day 210"
+  },
+  {
+   "ARMCD": "A200SD",
+   "ARM": "ALN-PCSSC 200 mg, single dose",
+   "TAETORD": 1,
+   "ETCD": "SCRN",
+   "ELEMENT": "Screening",
+   "TABRANCH": "Randomized to ALN-PCSSC 200 mg, single dose",
+   "TATRANS": "",
+   "EPOCH": "SCREENING",
+   "src": "Screening: Day -14 to -1"
+  },
+  {
+   "ARMCD": "A200SD",
+   "ARM": "ALN-PCSSC 200 mg, single dose",
+   "TAETORD": 2,
+   "ETCD": "A200SD",
+   "ELEMENT": "ALN-PCSSC 200 mg, Day 1",
+   "TABRANCH": "",
+   "TATRANS": "",
+   "EPOCH": "TREATMENT",
+   "src": "200 mg ALN-PCSSC 60 1.0"
+  },
+  {
+   "ARMCD": "A200SD",
+   "ARM": "ALN-PCSSC 200 mg, single dose",
+   "TAETORD": 3,
+   "ETCD": "FUSD",
+   "ELEMENT": "Follow-up after single dose",
+   "TABRANCH": "",
+   "TATRANS": "",
+   "EPOCH": "FOLLOW-UP",
+   "src": "Follow-up: Days 2 to 210; EOS on Day 210"
+  },
+  {
+   "ARMCD": "PBO300SD",
+   "ARM": "Placebo for 300 mg, single dose",
+   "TAETORD": 1,
+   "ETCD": "SCRN",
+   "ELEMENT": "Screening",
+   "TABRANCH": "Randomized to Placebo for 300 mg, single dose",
+   "TATRANS": "",
+   "EPOCH": "SCREENING",
+   "src": "Screening: Day -14 to -1"
+  },
+  {
+   "ARMCD": "PBO300SD",
+   "ARM": "Placebo for 300 mg, single dose",
+   "TAETORD": 2,
+   "ETCD": "PBOSD",
+   "ELEMENT": "Placebo, Day 1",
+   "TABRANCH": "",
+   "TATRANS": "",
+   "EPOCH": "TREATMENT",
+   "src": "Placebo for 300 mg 20 1.5"
+  },
+  {
+   "ARMCD": "PBO300SD",
+   "ARM": "Placebo for 300 mg, single dose",
+   "TAETORD": 3,
+   "ETCD": "FUSD",
+   "ELEMENT": "Follow-up after single dose",
+   "TABRANCH": "",
+   "TATRANS": "",
+   "EPOCH": "FOLLOW-UP",
+   "src": "Follow-up: Days 2 to 210; EOS on Day 210"
+  },
+  {
+   "ARMCD": "A300SD",
+   "ARM": "ALN-PCSSC 300 mg, single dose",
+   "TAETORD": 1,
+   "ETCD": "SCRN",
+   "ELEMENT": "Screening",
+   "TABRANCH": "Randomized to ALN-PCSSC 300 mg, single dose",
+   "TATRANS": "",
+   "EPOCH": "SCREENING",
+   "src": "Screening: Day -14 to -1"
+  },
+  {
+   "ARMCD": "A300SD",
+   "ARM": "ALN-PCSSC 300 mg, single dose",
+   "TAETORD": 2,
+   "ETCD": "A300SD",
+   "ELEMENT": "ALN-PCSSC 300 mg, Day 1",
+   "TABRANCH": "",
+   "TATRANS": "",
+   "EPOCH": "TREATMENT",
+   "src": "300 mg ALN-PCSSC 60 1.5"
+  },
+  {
+   "ARMCD": "A300SD",
+   "ARM": "ALN-PCSSC 300 mg, single dose",
+   "TAETORD": 3,
+   "ETCD": "FUSD",
+   "ELEMENT": "Follow-up after single dose",
+   "TABRANCH": "",
+   "TATRANS": "",
+   "EPOCH": "FOLLOW-UP",
+   "src": "Follow-up: Days 2 to 210; EOS on Day 210"
+  },
+  {
+   "ARMCD": "PBO500SD",
+   "ARM": "Placebo for 500 mg, single dose (two injections)",
+   "TAETORD": 1,
+   "ETCD": "SCRN",
+   "ELEMENT": "Screening",
+   "TABRANCH": "Randomized to Placebo for 500 mg, single dose (two injections)",
+   "TATRANS": "",
+   "EPOCH": "SCREENING",
+   "src": "Screening: Day -14 to -1"
+  },
+  {
+   "ARMCD": "PBO500SD",
+   "ARM": "Placebo for 500 mg, single dose (two injections)",
+   "TAETORD": 2,
+   "ETCD": "PBOSD",
+   "ELEMENT": "Placebo, Day 1",
+   "TABRANCH": "",
+   "TATRANS": "",
+   "EPOCH": "TREATMENT",
+   "src": "Placebo for 500 mg 20 2.5a"
+  },
+  {
+   "ARMCD": "PBO500SD",
+   "ARM": "Placebo for 500 mg, single dose (two injections)",
+   "TAETORD": 3,
+   "ETCD": "FUSD",
+   "ELEMENT": "Follow-up after single dose",
+   "TABRANCH": "",
+   "TATRANS": "",
+   "EPOCH": "FOLLOW-UP",
+   "src": "Follow-up: Days 2 to 210; EOS on Day 210"
+  },
+  {
+   "ARMCD": "A500SD",
+   "ARM": "ALN-PCSSC 500 mg, single dose (two injections)",
+   "TAETORD": 1,
+   "ETCD": "SCRN",
+   "ELEMENT": "Screening",
+   "TABRANCH": "Randomized to ALN-PCSSC 500 mg, single dose (two injections)",
+   "TATRANS": "",
+   "EPOCH": "SCREENING",
+   "src": "Screening: Day -14 to -1"
+  },
+  {
+   "ARMCD": "A500SD",
+   "ARM": "ALN-PCSSC 500 mg, single dose (two injections)",
+   "TAETORD": 2,
+   "ETCD": "A500SD",
+   "ELEMENT": "ALN-PCSSC 500 mg, Day 1",
+   "TABRANCH": "",
+   "TATRANS": "",
+   "EPOCH": "TREATMENT",
+   "src": "500 mg ALN-PCSSC 60 2.5a"
+  },
+  {
+   "ARMCD": "A500SD",
+   "ARM": "ALN-PCSSC 500 mg, single dose (two injections)",
+   "TAETORD": 3,
+   "ETCD": "FUSD",
+   "ELEMENT": "Follow-up after single dose",
+   "TABRANCH": "",
+   "TATRANS": "",
+   "EPOCH": "FOLLOW-UP",
+   "src": "Follow-up: Days 2 to 210; EOS on Day 210"
+  },
+  {
+   "ARMCD": "PBO100TD",
+   "ARM": "Placebo for 100 mg, two doses",
+   "TAETORD": 1,
+   "ETCD": "SCRN",
+   "ELEMENT": "Screening",
+   "TABRANCH": "Randomized to Placebo for 100 mg, two doses",
+   "TATRANS": "",
+   "EPOCH": "SCREENING",
+   "src": "Screening: Day -14 to -1"
+  },
+  {
+   "ARMCD": "PBO100TD",
+   "ARM": "Placebo for 100 mg, two doses",
+   "TAETORD": 2,
+   "ETCD": "PBOTD",
+   "ELEMENT": "Placebo, Day 1 and Day 90",
+   "TABRANCH": "",
+   "TATRANS": "",
+   "EPOCH": "TREATMENT",
+   "src": "Placebo for 100 mg 20 0.5"
+  },
+  {
+   "ARMCD": "PBO100TD",
+   "ARM": "Placebo for 100 mg, two doses",
+   "TAETORD": 3,
+   "ETCD": "FUTD",
+   "ELEMENT": "Follow-up after two doses",
+   "TABRANCH": "",
+   "TATRANS": "",
+   "EPOCH": "FOLLOW-UP",
+   "src": "Follow-up: Days 91 to 210; EOS on Day 210"
+  },
+  {
+   "ARMCD": "A100TD",
+   "ARM": "ALN-PCSSC 100 mg, two doses",
+   "TAETORD": 1,
+   "ETCD": "SCRN",
+   "ELEMENT": "Screening",
+   "TABRANCH": "Randomized to ALN-PCSSC 100 mg, two doses",
+   "TATRANS": "",
+   "EPOCH": "SCREENING",
+   "src": "Screening: Day -14 to -1"
+  },
+  {
+   "ARMCD": "A100TD",
+   "ARM": "ALN-PCSSC 100 mg, two doses",
+   "TAETORD": 2,
+   "ETCD": "A100TD",
+   "ELEMENT": "ALN-PCSSC 100 mg, Day 1 and Day 90",
+   "TABRANCH": "",
+   "TATRANS": "",
+   "EPOCH": "TREATMENT",
+   "src": "100 mg ALN-PCSSC 60 0.5"
+  },
+  {
+   "ARMCD": "A100TD",
+   "ARM": "ALN-PCSSC 100 mg, two doses",
+   "TAETORD": 3,
+   "ETCD": "FUTD",
+   "ELEMENT": "Follow-up after two doses",
+   "TABRANCH": "",
+   "TATRANS": "",
+   "EPOCH": "FOLLOW-UP",
+   "src": "Follow-up: Days 91 to 210; EOS on Day 210"
+  },
+  {
+   "ARMCD": "PBO200TD",
+   "ARM": "Placebo for 200 mg, two doses",
+   "TAETORD": 1,
+   "ETCD": "SCRN",
+   "ELEMENT": "Screening",
+   "TABRANCH": "Randomized to Placebo for 200 mg, two doses",
+   "TATRANS": "",
+   "EPOCH": "SCREENING",
+   "src": "Screening: Day -14 to -1"
+  },
+  {
+   "ARMCD": "PBO200TD",
+   "ARM": "Placebo for 200 mg, two doses",
+   "TAETORD": 2,
+   "ETCD": "PBOTD",
+   "ELEMENT": "Placebo, Day 1 and Day 90",
+   "TABRANCH": "",
+   "TATRANS": "",
+   "EPOCH": "TREATMENT",
+   "src": "Placebo for 200 mg 20 1.0"
+  },
+  {
+   "ARMCD": "PBO200TD",
+   "ARM": "Placebo for 200 mg, two doses",
+   "TAETORD": 3,
+   "ETCD": "FUTD",
+   "ELEMENT": "Follow-up after two doses",
+   "TABRANCH": "",
+   "TATRANS": "",
+   "EPOCH": "FOLLOW-UP",
+   "src": "Follow-up: Days 91 to 210; EOS on Day 210"
+  },
+  {
+   "ARMCD": "A200TD",
+   "ARM": "ALN-PCSSC 200 mg, two doses",
+   "TAETORD": 1,
+   "ETCD": "SCRN",
+   "ELEMENT": "Screening",
+   "TABRANCH": "Randomized to ALN-PCSSC 200 mg, two doses",
+   "TATRANS": "",
+   "EPOCH": "SCREENING",
+   "src": "Screening: Day -14 to -1"
+  },
+  {
+   "ARMCD": "A200TD",
+   "ARM": "ALN-PCSSC 200 mg, two doses",
+   "TAETORD": 2,
+   "ETCD": "A200TD",
+   "ELEMENT": "ALN-PCSSC 200 mg, Day 1 and Day 90",
+   "TABRANCH": "",
+   "TATRANS": "",
+   "EPOCH": "TREATMENT",
+   "src": "200 mg ALN-PCSSC 60 1.0"
+  },
+  {
+   "ARMCD": "A200TD",
+   "ARM": "ALN-PCSSC 200 mg, two doses",
+   "TAETORD": 3,
+   "ETCD": "FUTD",
+   "ELEMENT": "Follow-up after two doses",
+   "TABRANCH": "",
+   "TATRANS": "",
+   "EPOCH": "FOLLOW-UP",
+   "src": "Follow-up: Days 91 to 210; EOS on Day 210"
+  },
+  {
+   "ARMCD": "PBO300TD",
+   "ARM": "Placebo for 300 mg, two doses",
+   "TAETORD": 1,
+   "ETCD": "SCRN",
+   "ELEMENT": "Screening",
+   "TABRANCH": "Randomized to Placebo for 300 mg, two doses",
+   "TATRANS": "",
+   "EPOCH": "SCREENING",
+   "src": "Screening: Day -14 to -1"
+  },
+  {
+   "ARMCD": "PBO300TD",
+   "ARM": "Placebo for 300 mg, two doses",
+   "TAETORD": 2,
+   "ETCD": "PBOTD",
+   "ELEMENT": "Placebo, Day 1 and Day 90",
+   "TABRANCH": "",
+   "TATRANS": "",
+   "EPOCH": "TREATMENT",
+   "src": "Placebo for 300 mg 20 1.5"
+  },
+  {
+   "ARMCD": "PBO300TD",
+   "ARM": "Placebo for 300 mg, two doses",
+   "TAETORD": 3,
+   "ETCD": "FUTD",
+   "ELEMENT": "Follow-up after two doses",
+   "TABRANCH": "",
+   "TATRANS": "",
+   "EPOCH": "FOLLOW-UP",
+   "src": "Follow-up: Days 91 to 210; EOS on Day 210"
+  },
+  {
+   "ARMCD": "A300TD",
+   "ARM": "ALN-PCSSC 300 mg, two doses",
+   "TAETORD": 1,
+   "ETCD": "SCRN",
+   "ELEMENT": "Screening",
+   "TABRANCH": "Randomized to ALN-PCSSC 300 mg, two doses",
+   "TATRANS": "",
+   "EPOCH": "SCREENING",
+   "src": "Screening: Day -14 to -1"
+  },
+  {
+   "ARMCD": "A300TD",
+   "ARM": "ALN-PCSSC 300 mg, two doses",
+   "TAETORD": 2,
+   "ETCD": "A300TD",
+   "ELEMENT": "ALN-PCSSC 300 mg, Day 1 and Day 90",
+   "TABRANCH": "",
+   "TATRANS": "",
+   "EPOCH": "TREATMENT",
+   "src": "300 mg ALN-PCSSC 60 1.5"
+  },
+  {
+   "ARMCD": "A300TD",
+   "ARM": "ALN-PCSSC 300 mg, two doses",
+   "TAETORD": 3,
+   "ETCD": "FUTD",
+   "ELEMENT": "Follow-up after two doses",
+   "TABRANCH": "",
+   "TATRANS": "",
+   "EPOCH": "FOLLOW-UP",
+   "src": "Follow-up: Days 91 to 210; EOS on Day 210"
+  }
+ ],
+ "TE": [
+  {
+   "ETCD": "SCRN",
+   "ELEMENT": "Screening",
+   "TESTRL": "Informed consent",
+   "TEENRL": "Randomization on Day 1 (up to 14 days)",
+   "TEDUR": "",
+   "src": "Screening: Day -14 to -1"
+  },
+  {
+   "ETCD": "PBOSD",
+   "ELEMENT": "Placebo, Day 1",
+   "TESTRL": "Injection of Placebo on Day 1",
+   "TEENRL": "End of Day 1",
+   "TEDUR": "P1D",
+   "src": "Treatment Phase: Day 1"
+  },
+  {
+   "ETCD": "A200SD",
+   "ELEMENT": "ALN-PCSSC 200 mg, Day 1",
+   "TESTRL": "Injection of ALN-PCSSC 200 mg on Day 1",
+   "TEENRL": "End of Day 1",
+   "TEDUR": "P1D",
+   "src": "Treatment Phase: Day 1"
+  },
+  {
+   "ETCD": "A300SD",
+   "ELEMENT": "ALN-PCSSC 300 mg, Day 1",
+   "TESTRL": "Injection of ALN-PCSSC 300 mg on Day 1",
+   "TEENRL": "End of Day 1",
+   "TEDUR": "P1D",
+   "src": "Treatment Phase: Day 1"
+  },
+  {
+   "ETCD": "A500SD",
+   "ELEMENT": "ALN-PCSSC 500 mg, Day 1",
+   "TESTRL": "Injection of ALN-PCSSC 500 mg on Day 1",
+   "TEENRL": "End of Day 1",
+   "TEDUR": "P1D",
+   "src": "Treatment Phase: Day 1"
+  },
+  {
+   "ETCD": "PBOTD",
+   "ELEMENT": "Placebo, Day 1 and Day 90",
+   "TESTRL": "First injection of Placebo on Day 1",
+   "TEENRL": "End of Day 90 (second injection given on Day 90)",
+   "TEDUR": "P90D",
+   "src": "Treatment Phase: Day 1 to Day 90"
+  },
+  {
+   "ETCD": "A100TD",
+   "ELEMENT": "ALN-PCSSC 100 mg, Day 1 and Day 90",
+   "TESTRL": "First injection of ALN-PCSSC 100 mg on Day 1",
+   "TEENRL": "End of Day 90 (second injection given on Day 90)",
+   "TEDUR": "P90D",
+   "src": "Treatment Phase: Day 1 to Day 90"
+  },
+  {
+   "ETCD": "A200TD",
+   "ELEMENT": "ALN-PCSSC 200 mg, Day 1 and Day 90",
+   "TESTRL": "First injection of ALN-PCSSC 200 mg on Day 1",
+   "TEENRL": "End of Day 90 (second injection given on Day 90)",
+   "TEDUR": "P90D",
+   "src": "Treatment Phase: Day 1 to Day 90"
+  },
+  {
+   "ETCD": "A300TD",
+   "ELEMENT": "ALN-PCSSC 300 mg, Day 1 and Day 90",
+   "TESTRL": "First injection of ALN-PCSSC 300 mg on Day 1",
+   "TEENRL": "End of Day 90 (second injection given on Day 90)",
+   "TEDUR": "P90D",
+   "src": "Treatment Phase: Day 1 to Day 90"
+  },
+  {
+   "ETCD": "FUSD",
+   "ELEMENT": "Follow-up after single dose",
+   "TESTRL": "Day 2",
+   "TEENRL": "End of study visit on Day 210",
+   "TEDUR": "P209D",
+   "src": "Follow-up: Days 2 to 210; EOS on Day 210"
+  },
+  {
+   "ETCD": "FUTD",
+   "ELEMENT": "Follow-up after two doses",
+   "TESTRL": "Day 91",
+   "TEENRL": "End of study visit on Day 210",
+   "TEDUR": "P120D",
+   "src": "Follow-up: Days 91 to 210; EOS on Day 210"
+  }
+ ],
+ "TV": [
+  {
+   "VISITNUM": 1,
+   "VISIT": "SCREENING",
+   "VISITDY": -14,
+   "TVSTRL": "Day -14 to Day -1",
+   "TVENRL": "",
+   "src": "Screening: Day -14 to -1"
+  },
+  {
+   "VISITNUM": 2,
+   "VISIT": "DAY 1",
+   "VISITDY": 1,
+   "TVSTRL": "Day 1: randomization and first injection",
+   "TVENRL": "",
+   "src": "Randomization, initiation of study drug: Day 1"
+  },
+  {
+   "VISITNUM": 3,
+   "VISIT": "FU1",
+   "VISITDY": 14,
+   "TVSTRL": "Day 14 ± 2 days",
+   "TVENRL": "",
+   "src": "Subjects will return at Day 14 and Day 30 and then at monthly intervals for"
+  },
+  {
+   "VISITNUM": 4,
+   "VISIT": "FU2",
+   "VISITDY": 30,
+   "TVSTRL": "Day 30 ± 3 days",
+   "TVENRL": "",
+   "src": "Subjects will return at Day 14 and Day 30 and then at monthly intervals for"
+  },
+  {
+   "VISITNUM": 5,
+   "VISIT": "FU3",
+   "VISITDY": 60,
+   "TVSTRL": "Day 60 ± 3 days",
+   "TVENRL": "",
+   "src": "then at monthly intervals for"
+  },
+  {
+   "VISITNUM": 6,
+   "VISIT": "FU4",
+   "VISITDY": 90,
+   "TVSTRL": "Day 90 ± 3 days; second injection for two-dose arms",
+   "TVENRL": "",
+   "src": "ALN-PCSSC or placebo at the Day 90 visit and will have an extra visit on Day 104 (14 days after the second dose"
+  },
+  {
+   "VISITNUM": 7,
+   "VISIT": "FU5",
+   "VISITDY": 104,
+   "ARMCD": "PBO100TD",
+   "ARM": "Placebo for 100 mg, two doses",
+   "TVSTRL": "Day 104 ± 3 days; two-dose arms only (14 days after the second dose)",
+   "TVENRL": "",
+   "src": "ALN-PCSSC or placebo at the Day 90 visit and will have an extra visit on Day 104 (14 days after the second dose"
+  },
+  {
+   "VISITNUM": 7,
+   "VISIT": "FU5",
+   "VISITDY": 104,
+   "ARMCD": "A100TD",
+   "ARM": "ALN-PCSSC 100 mg, two doses",
+   "TVSTRL": "Day 104 ± 3 days; two-dose arms only (14 days after the second dose)",
+   "TVENRL": "",
+   "src": "ALN-PCSSC or placebo at the Day 90 visit and will have an extra visit on Day 104 (14 days after the second dose"
+  },
+  {
+   "VISITNUM": 7,
+   "VISIT": "FU5",
+   "VISITDY": 104,
+   "ARMCD": "PBO200TD",
+   "ARM": "Placebo for 200 mg, two doses",
+   "TVSTRL": "Day 104 ± 3 days; two-dose arms only (14 days after the second dose)",
+   "TVENRL": "",
+   "src": "ALN-PCSSC or placebo at the Day 90 visit and will have an extra visit on Day 104 (14 days after the second dose"
+  },
+  {
+   "VISITNUM": 7,
+   "VISIT": "FU5",
+   "VISITDY": 104,
+   "ARMCD": "A200TD",
+   "ARM": "ALN-PCSSC 200 mg, two doses",
+   "TVSTRL": "Day 104 ± 3 days; two-dose arms only (14 days after the second dose)",
+   "TVENRL": "",
+   "src": "ALN-PCSSC or placebo at the Day 90 visit and will have an extra visit on Day 104 (14 days after the second dose"
+  },
+  {
+   "VISITNUM": 7,
+   "VISIT": "FU5",
+   "VISITDY": 104,
+   "ARMCD": "PBO300TD",
+   "ARM": "Placebo for 300 mg, two doses",
+   "TVSTRL": "Day 104 ± 3 days; two-dose arms only (14 days after the second dose)",
+   "TVENRL": "",
+   "src": "ALN-PCSSC or placebo at the Day 90 visit and will have an extra visit on Day 104 (14 days after the second dose"
+  },
+  {
+   "VISITNUM": 7,
+   "VISIT": "FU5",
+   "VISITDY": 104,
+   "ARMCD": "A300TD",
+   "ARM": "ALN-PCSSC 300 mg, two doses",
+   "TVSTRL": "Day 104 ± 3 days; two-dose arms only (14 days after the second dose)",
+   "TVENRL": "",
+   "src": "ALN-PCSSC or placebo at the Day 90 visit and will have an extra visit on Day 104 (14 days after the second dose"
+  },
+  {
+   "VISITNUM": 8,
+   "VISIT": "FU6",
+   "VISITDY": 120,
+   "TVSTRL": "Day 120 ± 3 days",
+   "TVENRL": "",
+   "src": "then at monthly intervals for"
+  },
+  {
+   "VISITNUM": 9,
+   "VISIT": "FU7",
+   "VISITDY": 150,
+   "TVSTRL": "Day 150 ± 3 days",
+   "TVENRL": "",
+   "src": "then at monthly intervals for"
+  },
+  {
+   "VISITNUM": 10,
+   "VISIT": "FU8",
+   "VISITDY": 180,
+   "TVSTRL": "Day 180 ± 3 days",
+   "TVENRL": "",
+   "src": "then at monthly intervals for"
+  },
+  {
+   "VISITNUM": 11,
+   "VISIT": "FU9 (EOS)",
+   "VISITDY": 210,
+   "TVSTRL": "Day 210 ± 3 days; end of study",
+   "TVENRL": "",
+   "src": "End of study (EOS) evaluations will be conducted at the EOS visit (Day 210)."
+  },
+  {
+   "VISITNUM": 12,
+   "VISIT": "FU10",
+   "VISITDY": 240,
+   "TVSTRL": "Day 240 ± 3 days; only if LDL-C has not returned to >80% of baseline",
+   "TVENRL": "",
+   "src": "or until Day 360): Days 240, 270, 300, 330, and 360"
+  },
+  {
+   "VISITNUM": 13,
+   "VISIT": "FU11",
+   "VISITDY": 270,
+   "TVSTRL": "Day 270 ± 3 days; only if LDL-C has not returned to >80% of baseline",
+   "TVENRL": "",
+   "src": "or until Day 360): Days 240, 270, 300, 330, and 360"
+  },
+  {
+   "VISITNUM": 14,
+   "VISIT": "FU12",
+   "VISITDY": 300,
+   "TVSTRL": "Day 300 ± 3 days; only if LDL-C has not returned to >80% of baseline",
+   "TVENRL": "",
+   "src": "or until Day 360): Days 240, 270, 300, 330, and 360"
+  },
+  {
+   "VISITNUM": 15,
+   "VISIT": "FU13",
+   "VISITDY": 330,
+   "TVSTRL": "Day 330 ± 3 days; only if LDL-C has not returned to >80% of baseline",
+   "TVENRL": "",
+   "src": "or until Day 360): Days 240, 270, 300, 330, and 360"
+  },
+  {
+   "VISITNUM": 16,
+   "VISIT": "FU14",
+   "VISITDY": 360,
+   "TVSTRL": "Day 360 ± 3 days; only if LDL-C has not returned to >80% of baseline",
+   "TVENRL": "",
+   "src": "or until Day 360): Days 240, 270, 300, 330, and 360"
+  }
+ ],
+ "TI": [
+  {
+   "IETESTCD": "INCL01",
+   "IETEST": "Male or female subjects ≥18 years of age.",
+   "IECAT": "INCLUSION",
+   "IESCAT": "",
+   "src": "1. Male or female subjects ≥18 years of age."
+  },
+  {
+   "IETESTCD": "INCL02",
+   "IETEST": "History of ASCVD or ASCVD-risk equivalents (symptomatic atherosclerosis, type 2 diabetes, familial hypercholesterolemia, or 10-year CV risk by Framingham score with a target LDL-C <100 mg/dL)",
+   "IECAT": "INCLUSION",
+   "IESCAT": "",
+   "src": "2. History of ASCVD or ASCVD-risk equivalents (symptomatic atherosclerosis, Type 2 diabetes, familial"
+  },
+  {
+   "IETESTCD": "INCL03",
+   "IETEST": "Serum LDL-C ≥1.8 mmol/L (≥70 mg/dL) for ASCVD subjects or ≥2.6 mmol/L (≥100 mg/dL) for ASCVD-risk equivalent subjects at screening",
+   "IECAT": "INCLUSION",
+   "IESCAT": "",
+   "src": "3. Serum LDL-C ≥1.8 mmol/L (≥70 mg/dL) for ASCVD subjects or ≥2.6 mmol/L (≥100 mg/dL) for"
+  },
+  {
+   "IETESTCD": "INCL04",
+   "IETEST": "Fasting triglyceride <4.52 mmol/L (<400 mg/dL) at screening",
+   "IECAT": "INCLUSION",
+   "IESCAT": "",
+   "src": "4. Fasting triglyceride <4.52 mmol/L (<400 mg/dL) at screening."
+  },
+  {
+   "IETESTCD": "INCL05",
+   "IETEST": "Calculated glomerular filtration rate >30 mL/min by estimated glomerular filtration rate (eGFR) using standardized local clinical methodology",
+   "IECAT": "INCLUSION",
+   "IESCAT": "",
+   "src": "5. Calculated glomerular filtration rate >30 mL/min by estimated glomerular filtration rate (eGFR) using"
+  },
+  {
+   "IETESTCD": "INCL06",
+   "IETEST": "Subjects on statins should be receiving a maximally tolerated dose (investigator's discretion)",
+   "IECAT": "INCLUSION",
+   "IESCAT": "",
+   "src": "6. Subjects on statins should be receiving a maximally tolerated dose (investigator’s discretion)."
+  },
+  {
+   "IETESTCD": "INCL07",
+   "IETEST": "Subjects on lipid-lower therapies (such as statin and/or ezetimibe) should be on a stable dose for ≥30 days before screening with no planned medication or dose change during study participation",
+   "IECAT": "INCLUSION",
+   "IESCAT": "",
+   "src": "7. Subjects on lipid-lower therapies (such as statin and/or ezetimibe) should be on a stable dose for ≥30 days"
+  },
+  {
+   "IETESTCD": "INCL08",
+   "IETEST": "Willing and able to give informed consent before initiation of any study-related procedures and willing to comply with all required study procedures",
+   "IECAT": "INCLUSION",
+   "IESCAT": "",
+   "src": "8. Willing and able to give informed consent before initiation of any study-related procedures and willing to"
+  },
+  {
+   "IETESTCD": "EXCL01",
+   "IETEST": "Any uncontrolled or serious disease, or any medical or surgical condition, that may interfere with participation or put the subject at significant risk",
+   "IECAT": "EXCLUSION",
+   "IESCAT": "",
+   "src": "1. Any uncontrolled or serious disease, or any medical or surgical condition, that may either interfere with"
+  },
+  {
+   "IETESTCD": "EXCL02",
+   "IETEST": "An underlying known disease, or surgical, physical, or medical condition that might interfere with interpretation of the clinical study results",
+   "IECAT": "EXCLUSION",
+   "IESCAT": "",
+   "src": "2. An underlying known disease, or surgical, physical, or medical condition that, in the opinion of the"
+  },
+  {
+   "IETESTCD": "EXCL03",
+   "IETEST": "New York Heart Association (NYHA) class II, III or IV heart failure or last known left ventricular ejection fraction <30%",
+   "IECAT": "EXCLUSION",
+   "IESCAT": "",
+   "src": "3. New York Heart Association (NYHA) class II, III or IV heart failure or last known left ventricular"
+  },
+  {
+   "IETESTCD": "EXCL04",
+   "IETEST": "Cardiac arrhythmia within 3 months prior to randomization that is not controlled by medication or via ablation",
+   "IECAT": "EXCLUSION",
+   "IESCAT": "",
+   "src": "4. Cardiac arrhythmia within 3 months prior to randomization that is not controlled by medication or via"
+  },
+  {
+   "IETESTCD": "EXCL05",
+   "IETEST": "Any history of hemorrhagic stroke",
+   "IECAT": "EXCLUSION",
+   "IESCAT": "",
+   "src": "5. Any history of hemorrhagic stroke."
+  },
+  {
+   "IETESTCD": "EXCL06",
+   "IETEST": "Major adverse cardiac event within 6 months prior to randomization",
+   "IECAT": "EXCLUSION",
+   "IESCAT": "",
+   "src": "6. Major adverse cardiac event within 6 months prior to randomization."
+  },
+  {
+   "IETESTCD": "EXCL07",
+   "IETEST": "Uncontrolled severe hypertension: systolic blood pressure >180 mmHg or diastolic blood pressure >110 mmHg prior to randomization despite anti-hypertensive therapy",
+   "IECAT": "EXCLUSION",
+   "IESCAT": "",
+   "src": "7. Uncontrolled severe hypertension: systolic blood pressure >180 mmHg or diastolic blood pressure"
+  },
+  {
+   "IETESTCD": "EXCL08",
+   "IETEST": "Poorly controlled Type 2 diabetes, ie, HbA1c >10.0% prior to randomization",
+   "IECAT": "EXCLUSION",
+   "IESCAT": "",
+   "src": "8. Poorly controlled Type 2 diabetes, ie, glycated hemoglobin A1c (HbA1c) >10.0% prior to randomization."
+  },
+  {
+   "IETESTCD": "EXCL09",
+   "IETEST": "Active liver disease, or unexplained ALT or AST >2x ULN, or total bilirubin >1.5x ULN at screening confirmed by a repeat measurement at least 1 week apart",
+   "IECAT": "EXCLUSION",
+   "IESCAT": "",
+   "src": "9. Active liver disease defined as any known current infectious, neoplastic, or metabolic pathology of the"
+  },
+  {
+   "IETESTCD": "EXCL10",
+   "IETEST": "Serious comorbid disease in which the life expectancy of the subject is shorter than the duration of the trial, including cancers other than treated basal-cell carcinoma >5 years before screening",
+   "IECAT": "EXCLUSION",
+   "IESCAT": "",
+   "src": "10. Serious comorbid disease in which the life expectancy of the subject is shorter than the duration of the"
+  },
+  {
+   "IETESTCD": "EXCL11",
+   "IETEST": "Females who are pregnant or nursing, or of childbearing potential and unwilling to use at least two methods of contraception",
+   "IECAT": "EXCLUSION",
+   "IESCAT": "",
+   "src": "11. Females who are pregnant or nursing, or who are of childbearing potential and unwilling to use at least"
+  },
+  {
+   "IETESTCD": "EXCL12",
+   "IETEST": "Males who are unwilling to use an acceptable method of birth control during the entire study period",
+   "IECAT": "EXCLUSION",
+   "IESCAT": "",
+   "src": "12. Males who are unwilling to use an acceptable method of birth control during the entire study period"
+  },
+  {
+   "IETESTCD": "EXCL13",
+   "IETEST": "Known history of alcohol and/or drug abuse within the last 5 years",
+   "IECAT": "EXCLUSION",
+   "IESCAT": "",
+   "src": "13. Known history of alcohol and/or drug abuse with the last 5 years."
+  },
+  {
+   "IETESTCD": "EXCL14",
+   "IETEST": "Treatment with other investigational medicinal products or devices within 30 days or five half-lives, whichever is longer",
+   "IECAT": "EXCLUSION",
+   "IESCAT": "",
+   "src": "14. Treatment with other investigational medicinal products or devices within 30 days or five half˗lives,"
+  },
+  {
+   "IETESTCD": "EXCL15",
+   "IETEST": "Use of other investigational medicinal products or devices during the course of the study",
+   "IECAT": "EXCLUSION",
+   "IESCAT": "",
+   "src": "15. Use of other investigational medicinal products or devices during the course of the study."
+  },
+  {
+   "IETESTCD": "EXCL16",
+   "IETEST": "Any condition that according to the investigator could interfere with the conduct of the study",
+   "IECAT": "EXCLUSION",
+   "IESCAT": "",
+   "src": "16. Any condition that according to the investigator could interfere with the conduct of the study, such as but"
+  },
+  {
+   "IETESTCD": "EXCL17",
+   "IETEST": "Previous or current treatment (within 90 days of screening) with monoclonal antibodies directed towards PCSK9",
+   "IECAT": "EXCLUSION",
+   "IESCAT": "",
+   "src": "17. Previous or current treatment (within 90 days of screening) with monoclonal antibodies directed towards"
+  }
+ ]
+}

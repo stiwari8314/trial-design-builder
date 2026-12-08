@@ -1,0 +1,72 @@
+{
+ "changes": [
+  {
+   "time": "00:14",
+   "quote": "add a two-week safety follow-up after the last dose, for all three arms",
+   "summary": "Add a 2-week Follow-up element (FU) at the end of every arm.",
+   "ops": [
+    {
+     "op": "addElement",
+     "etcd": "FU",
+     "element": "Follow-up",
+     "epoch": "FOLLOW-UP",
+     "testrl": "Last dose of study drug",
+     "teenrl": "2 weeks after start of Element",
+     "tedur": "P2W",
+     "arms": "all"
+    }
+   ]
+  },
+  {
+   "time": "00:33",
+   "quote": "the maximum age is now 85 years",
+   "summary": "Set AGEMAX to P85Y. It had no upper limit (PINF).",
+   "ops": [
+    {
+     "op": "set",
+     "d": "TS",
+     "match": {
+      "TSPARMCD": "AGEMAX"
+     },
+     "values": {
+      "TSVAL": "P85Y",
+      "TSVALNF": ""
+     }
+    }
+   ]
+  },
+  {
+   "time": "00:52",
+   "quote": "The follow-up visit will be at Week 28, Day 197, plus or minus three days.",
+   "summary": "Add visit WEEK 28 on Day 197.",
+   "ops": [
+    {
+     "op": "add",
+     "d": "TV",
+     "row": {
+      "VISIT": "WEEK 28",
+      "VISITDY": 197,
+      "TVSTRL": "Day 197 \u00b1 3 days; follow-up"
+     }
+    }
+   ]
+  },
+  {
+   "time": "01:10",
+   "quote": "the total time on study goes from 26 to 28 weeks",
+   "summary": "Set LENGTH to P28W.",
+   "ops": [
+    {
+     "op": "set",
+     "d": "TS",
+     "match": {
+      "TSPARMCD": "LENGTH"
+     },
+     "values": {
+      "TSVAL": "P28W"
+     }
+    }
+   ]
+  }
+ ]
+}

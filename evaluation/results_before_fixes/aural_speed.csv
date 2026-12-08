@@ -1,0 +1,7 @@
+whisper,audio,audio_s,tts_s,stt_s,stt_realtime_factor,tts_realtime_factor
+base.en,clean,90.63,3.49,8.4,0.09,0.04
+base.en,noise 10 dB SNR,90.56,2.3,7.77,0.09,0.02
+base.en,noise 5 dB SNR,91.04,2.42,8.6,0.1,0.03
+small.en,clean,91.41,4.45,37.71,0.41,0.05
+small.en,noise 10 dB SNR,90.97,4.93,26.1,0.29,0.05
+small.en,noise 5 dB SNR,90.83,4.07,24.82,0.27,0.04

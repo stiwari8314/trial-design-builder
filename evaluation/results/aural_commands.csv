@@ -1,0 +1,289 @@
+whisper,audio,voice,command,heard,ok
+base.en,clean,en_US-lessac-medium,next issue,Next issue.,True
+base.en,clean,en_US-lessac-medium,apply all fixes,Apply all fixes.,True
+base.en,clean,en_US-lessac-medium,mark AGEMAX reviewed,Mark Ajamak's reviewed.,False
+base.en,clean,en_US-lessac-medium,set the phase to phase three,Set the phase to phase 3.,True
+base.en,clean,en_US-lessac-medium,set maximum age to 85,Set maximum age to 85.,True
+base.en,clean,en_US-lessac-medium,show TE,OTE,False
+base.en,clean,en_US-lessac-medium,read the briefing,Read the briefing.,True
+base.en,clean,en_US-lessac-medium,set the blinding to single blind,Set the blinding to single blind.,True
+base.en,clean,en_US-lessac-medium,set minimum age to 18,Set minimum age to 18.,True
+base.en,clean,en_US-lessac-medium,show trial visits,Show trial visits.,True
+base.en,clean,en_US-lessac-medium,set the number of arms to 3,Set the number of arms to 3.,True
+base.en,clean,en_US-lessac-medium,set trial length to 28 weeks,Set trial length to 28 weeks.,True
+base.en,clean,en_US-ryan-medium,next issue,Next issue.,True
+base.en,clean,en_US-ryan-medium,apply all fixes,Apply all fixes.,True
+base.en,clean,en_US-ryan-medium,mark AGEMAX reviewed,Mark Ajamax reviewed.,True
+base.en,clean,en_US-ryan-medium,set the phase to phase three,Set the phase to phase 3.,True
+base.en,clean,en_US-ryan-medium,set maximum age to 85,Set maximum age to 85.,True
+base.en,clean,en_US-ryan-medium,show TE,Show to you.,False
+base.en,clean,en_US-ryan-medium,read the briefing,Read the briefing.,True
+base.en,clean,en_US-ryan-medium,set the blinding to single blind,Set the blinding to single blind.,True
+base.en,clean,en_US-ryan-medium,set minimum age to 18,Set minimum age to 18.,True
+base.en,clean,en_US-ryan-medium,show trial visits,Show trial visits.,True
+base.en,clean,en_US-ryan-medium,set the number of arms to 3,Set the number of arms to three.,True
+base.en,clean,en_US-ryan-medium,set trial length to 28 weeks,Set trial length to 28 weeks.,True
+base.en,clean,en_US-amy-medium,next issue,Next issue.,True
+base.en,clean,en_US-amy-medium,apply all fixes,Apply all fixes.,True
+base.en,clean,en_US-amy-medium,mark AGEMAX reviewed,Mark Ajamak's reviewed.,False
+base.en,clean,en_US-amy-medium,set the phase to phase three,Set the phase to phase 3,True
+base.en,clean,en_US-amy-medium,set maximum age to 85,Set maximum age to 85.,True
+base.en,clean,en_US-amy-medium,show TE,Show Tea,True
+base.en,clean,en_US-amy-medium,read the briefing,Read the briefing.,True
+base.en,clean,en_US-amy-medium,set the blinding to single blind,Set the blinding to single blind.,True
+base.en,clean,en_US-amy-medium,set minimum age to 18,Set minimum age 218,False
+base.en,clean,en_US-amy-medium,show trial visits,Show trial visits,True
+base.en,clean,en_US-amy-medium,set the number of arms to 3,Set the number of arms to three,True
+base.en,clean,en_US-amy-medium,set trial length to 28 weeks,Set trial length to 28 weeks.,True
+base.en,clean,en_US-joe-medium,next issue,Next issue,True
+base.en,clean,en_US-joe-medium,apply all fixes,Apply all fixes.,True
+base.en,clean,en_US-joe-medium,mark AGEMAX reviewed,Mark AGM X reviewed,False
+base.en,clean,en_US-joe-medium,set the phase to phase three,Set the face to Phase 3.,True
+base.en,clean,en_US-joe-medium,set maximum age to 85,Sub-maximum age to 85,False
+base.en,clean,en_US-joe-medium,show TE,Joe T.,False
+base.en,clean,en_US-joe-medium,read the briefing,Read the briefing.,True
+base.en,clean,en_US-joe-medium,set the blinding to single blind,Set the blinding to single blind.,True
+base.en,clean,en_US-joe-medium,set minimum age to 18,Subminimum age 218,False
+base.en,clean,en_US-joe-medium,show trial visits,Show trial visits.,True
+base.en,clean,en_US-joe-medium,set the number of arms to 3,Set the number of arms to 3.,True
+base.en,clean,en_US-joe-medium,set trial length to 28 weeks,Set trial length to 28 weeks.,True
+base.en,noise 10 dB SNR,en_US-lessac-medium,next issue,Next issue.,True
+base.en,noise 10 dB SNR,en_US-lessac-medium,apply all fixes,Apply all fixes.,True
+base.en,noise 10 dB SNR,en_US-lessac-medium,mark AGEMAX reviewed,Mark Ajamak's review.,False
+base.en,noise 10 dB SNR,en_US-lessac-medium,set the phase to phase three,Set the Phase to Phase 3.,True
+base.en,noise 10 dB SNR,en_US-lessac-medium,set maximum age to 85,Set maximum age to 85.,True
+base.en,noise 10 dB SNR,en_US-lessac-medium,show TE,show tea.,True
+base.en,noise 10 dB SNR,en_US-lessac-medium,read the briefing,Read the briefing.,True
+base.en,noise 10 dB SNR,en_US-lessac-medium,set the blinding to single blind,Set the blinding to single blind.,True
+base.en,noise 10 dB SNR,en_US-lessac-medium,set minimum age to 18,at minimum age to 18.,False
+base.en,noise 10 dB SNR,en_US-lessac-medium,show trial visits,show trial visits.,True
+base.en,noise 10 dB SNR,en_US-lessac-medium,set the number of arms to 3,Set the number of arms to 3.,True
+base.en,noise 10 dB SNR,en_US-lessac-medium,set trial length to 28 weeks,Set trial length to 28 weeks.,True
+base.en,noise 10 dB SNR,en_US-ryan-medium,next issue,Next issue.,True
+base.en,noise 10 dB SNR,en_US-ryan-medium,apply all fixes,Apply all fixes.,True
+base.en,noise 10 dB SNR,en_US-ryan-medium,mark AGEMAX reviewed,Mark Ajamak's review.,False
+base.en,noise 10 dB SNR,en_US-ryan-medium,set the phase to phase three,Set the face to phase 3.,True
+base.en,noise 10 dB SNR,en_US-ryan-medium,set maximum age to 85,Set maximum age to 85.,True
+base.en,noise 10 dB SNR,en_US-ryan-medium,show TE,show to you.,False
+base.en,noise 10 dB SNR,en_US-ryan-medium,read the briefing,Read the briefing.,True
+base.en,noise 10 dB SNR,en_US-ryan-medium,set the blinding to single blind,Set the blinding to single blind.,True
+base.en,noise 10 dB SNR,en_US-ryan-medium,set minimum age to 18,Set minimum age to 18.,True
+base.en,noise 10 dB SNR,en_US-ryan-medium,show trial visits,show trial visits.,True
+base.en,noise 10 dB SNR,en_US-ryan-medium,set the number of arms to 3,Set the number of arms to three.,True
+base.en,noise 10 dB SNR,en_US-ryan-medium,set trial length to 28 weeks,Set trial length to 28 weeks.,True
+base.en,noise 10 dB SNR,en_US-amy-medium,next issue,next issue,True
+base.en,noise 10 dB SNR,en_US-amy-medium,apply all fixes,Apply all fixes.,True
+base.en,noise 10 dB SNR,en_US-amy-medium,mark AGEMAX reviewed,Mark H. Max reviewed.,False
+base.en,noise 10 dB SNR,en_US-amy-medium,set the phase to phase three,Set the phase to phase 3.,True
+base.en,noise 10 dB SNR,en_US-amy-medium,set maximum age to 85,Set maximum age to 85.,True
+base.en,noise 10 dB SNR,en_US-amy-medium,show TE,show TV,False
+base.en,noise 10 dB SNR,en_US-amy-medium,read the briefing,Read the Briefings.,True
+base.en,noise 10 dB SNR,en_US-amy-medium,set the blinding to single blind,Set the blinding to single blind.,True
+base.en,noise 10 dB SNR,en_US-amy-medium,set minimum age to 18,Set minimum age 218.,False
+base.en,noise 10 dB SNR,en_US-amy-medium,show trial visits,Show trial visits,True
+base.en,noise 10 dB SNR,en_US-amy-medium,set the number of arms to 3,Set the number of arms to 3.,True
+base.en,noise 10 dB SNR,en_US-amy-medium,set trial length to 28 weeks,Set trial length to 28 weeks.,True
+base.en,noise 10 dB SNR,en_US-joe-medium,next issue,Next issue.,True
+base.en,noise 10 dB SNR,en_US-joe-medium,apply all fixes,apply all fixes.,True
+base.en,noise 10 dB SNR,en_US-joe-medium,mark AGEMAX reviewed,Mark AGMEX review.,False
+base.en,noise 10 dB SNR,en_US-joe-medium,set the phase to phase three,Set the face to face three.,True
+base.en,noise 10 dB SNR,en_US-joe-medium,set maximum age to 85,set maximum age to 85.,True
+base.en,noise 10 dB SNR,en_US-joe-medium,show TE,Joti,False
+base.en,noise 10 dB SNR,en_US-joe-medium,read the briefing,Read the briefing.,True
+base.en,noise 10 dB SNR,en_US-joe-medium,set the blinding to single blind,Set the blinding to single blind.,True
+base.en,noise 10 dB SNR,en_US-joe-medium,set minimum age to 18,Set minimum age to 18.,True
+base.en,noise 10 dB SNR,en_US-joe-medium,show trial visits,show trial visits.,True
+base.en,noise 10 dB SNR,en_US-joe-medium,set the number of arms to 3,Set the number of arms to three.,True
+base.en,noise 10 dB SNR,en_US-joe-medium,set trial length to 28 weeks,Set trial length to 28 weeks.,True
+base.en,noise 5 dB SNR,en_US-lessac-medium,next issue,Next issue.,True
+base.en,noise 5 dB SNR,en_US-lessac-medium,apply all fixes,Apply all fittings.,False
+base.en,noise 5 dB SNR,en_US-lessac-medium,mark AGEMAX reviewed,Mark Hagenet's review.,False
+base.en,noise 5 dB SNR,en_US-lessac-medium,set the phase to phase three,Set the face to face 3.,True
+base.en,noise 5 dB SNR,en_US-lessac-medium,set maximum age to 85,Set maximum age to 85.,True
+base.en,noise 5 dB SNR,en_US-lessac-medium,show TE,Show to you.,False
+base.en,noise 5 dB SNR,en_US-lessac-medium,read the briefing,Read the briefing.,True
+base.en,noise 5 dB SNR,en_US-lessac-medium,set the blinding to single blind,Set the blending to single-blind.,False
+base.en,noise 5 dB SNR,en_US-lessac-medium,set minimum age to 18,set minimum age to 18.,True
+base.en,noise 5 dB SNR,en_US-lessac-medium,show trial visits,show trial visits.,True
+base.en,noise 5 dB SNR,en_US-lessac-medium,set the number of arms to 3,Set the number of arms to three.,True
+base.en,noise 5 dB SNR,en_US-lessac-medium,set trial length to 28 weeks,Set trial length to 28 weeks.,True
+base.en,noise 5 dB SNR,en_US-ryan-medium,next issue,Next issue.,True
+base.en,noise 5 dB SNR,en_US-ryan-medium,apply all fixes,Apply all fixes.,True
+base.en,noise 5 dB SNR,en_US-ryan-medium,mark AGEMAX reviewed,Mark AGM X review.,False
+base.en,noise 5 dB SNR,en_US-ryan-medium,set the phase to phase three,Set the Phase to Phase 3.,True
+base.en,noise 5 dB SNR,en_US-ryan-medium,set maximum age to 85,Set maximum age to 85.,True
+base.en,noise 5 dB SNR,en_US-ryan-medium,show TE,show to you.,False
+base.en,noise 5 dB SNR,en_US-ryan-medium,read the briefing,Read the briefing.,True
+base.en,noise 5 dB SNR,en_US-ryan-medium,set the blinding to single blind,Set the blining to single blind.,False
+base.en,noise 5 dB SNR,en_US-ryan-medium,set minimum age to 18,Set minimum age to 18.,True
+base.en,noise 5 dB SNR,en_US-ryan-medium,show trial visits,show trial visits.,True
+base.en,noise 5 dB SNR,en_US-ryan-medium,set the number of arms to 3,Set the number of arms to three.,True
+base.en,noise 5 dB SNR,en_US-ryan-medium,set trial length to 28 weeks,Set trial length to 28 weeks.,True
+base.en,noise 5 dB SNR,en_US-amy-medium,next issue,next issue,True
+base.en,noise 5 dB SNR,en_US-amy-medium,apply all fixes,Apply all fixes.,True
+base.en,noise 5 dB SNR,en_US-amy-medium,mark AGEMAX reviewed,Mark H. Max reviewed.,False
+base.en,noise 5 dB SNR,en_US-amy-medium,set the phase to phase three,Set the phase to phase 3.,True
+base.en,noise 5 dB SNR,en_US-amy-medium,set maximum age to 85,Set maximum age to 85.,True
+base.en,noise 5 dB SNR,en_US-amy-medium,show TE,show tea,True
+base.en,noise 5 dB SNR,en_US-amy-medium,read the briefing,read the breathing,False
+base.en,noise 5 dB SNR,en_US-amy-medium,set the blinding to single blind,Set the blinding to single blind.,True
+base.en,noise 5 dB SNR,en_US-amy-medium,set minimum age to 18,Set minimum age to 18.,True
+base.en,noise 5 dB SNR,en_US-amy-medium,show trial visits,show trial visits,True
+base.en,noise 5 dB SNR,en_US-amy-medium,set the number of arms to 3,Set the number of arms to three.,True
+base.en,noise 5 dB SNR,en_US-amy-medium,set trial length to 28 weeks,set trial length to 28 weeks.,True
+base.en,noise 5 dB SNR,en_US-joe-medium,next issue,Next issue.,True
+base.en,noise 5 dB SNR,en_US-joe-medium,apply all fixes,apply all fixes.,True
+base.en,noise 5 dB SNR,en_US-joe-medium,mark AGEMAX reviewed,Mark age and that's review,False
+base.en,noise 5 dB SNR,en_US-joe-medium,set the phase to phase three,Set the face to face three.,True
+base.en,noise 5 dB SNR,en_US-joe-medium,set maximum age to 85,sub-maximum age to 85.,False
+base.en,noise 5 dB SNR,en_US-joe-medium,show TE,Show team.,False
+base.en,noise 5 dB SNR,en_US-joe-medium,read the briefing,Read the briefing.,True
+base.en,noise 5 dB SNR,en_US-joe-medium,set the blinding to single blind,Set the blinding to single blind.,True
+base.en,noise 5 dB SNR,en_US-joe-medium,set minimum age to 18,Subminimum H to AC.,False
+base.en,noise 5 dB SNR,en_US-joe-medium,show trial visits,show trial visits.,True
+base.en,noise 5 dB SNR,en_US-joe-medium,set the number of arms to 3,Set the number of arms to three.,True
+base.en,noise 5 dB SNR,en_US-joe-medium,set trial length to 28 weeks,Set trial Wednesday 28 weeks.,False
+small.en,clean,en_US-lessac-medium,next issue,Next issue.,True
+small.en,clean,en_US-lessac-medium,apply all fixes,Apply all fixes.,True
+small.en,clean,en_US-lessac-medium,mark AGEMAX reviewed,Mark Agemax reviewed.,True
+small.en,clean,en_US-lessac-medium,set the phase to phase three,Set the phase to phase 3.,True
+small.en,clean,en_US-lessac-medium,set maximum age to 85,Set maximum age to 85.,True
+small.en,clean,en_US-lessac-medium,show TE,Show T!,True
+small.en,clean,en_US-lessac-medium,read the briefing,Read the briefing.,True
+small.en,clean,en_US-lessac-medium,set the blinding to single blind,set the blinding to single blind.,True
+small.en,clean,en_US-lessac-medium,set minimum age to 18,Set minimum age to 18.,True
+small.en,clean,en_US-lessac-medium,show trial visits,show trial visits,True
+small.en,clean,en_US-lessac-medium,set the number of arms to 3,Set the number of arms to 3.,True
+small.en,clean,en_US-lessac-medium,set trial length to 28 weeks,Set trial length to 28 weeks.,True
+small.en,clean,en_US-ryan-medium,next issue,next issue,True
+small.en,clean,en_US-ryan-medium,apply all fixes,Apply all fixes.,True
+small.en,clean,en_US-ryan-medium,mark AGEMAX reviewed,Mark Agemax reviewed.,True
+small.en,clean,en_US-ryan-medium,set the phase to phase three,Set the phase to phase 3.,True
+small.en,clean,en_US-ryan-medium,set maximum age to 85,Set maximum age to 85.,True
+small.en,clean,en_US-ryan-medium,show TE,Show to you,False
+small.en,clean,en_US-ryan-medium,read the briefing,Read the briefing.,True
+small.en,clean,en_US-ryan-medium,set the blinding to single blind,Set the blinding to single blind.,True
+small.en,clean,en_US-ryan-medium,set minimum age to 18,Set minimum age to 18.,True
+small.en,clean,en_US-ryan-medium,show trial visits,show trial visits.,True
+small.en,clean,en_US-ryan-medium,set the number of arms to 3,Set the number of arms to 3.,True
+small.en,clean,en_US-ryan-medium,set trial length to 28 weeks,Set trial length to 28 weeks.,True
+small.en,clean,en_US-amy-medium,next issue,Next issue,True
+small.en,clean,en_US-amy-medium,apply all fixes,Apply all fixes.,True
+small.en,clean,en_US-amy-medium,mark AGEMAX reviewed,Mark H. Maxx Reviewed,False
+small.en,clean,en_US-amy-medium,set the phase to phase three,Set the phase to phase 3.,True
+small.en,clean,en_US-amy-medium,set maximum age to 85,Set maximum age to 85.,True
+small.en,clean,en_US-amy-medium,show TE,show tea,True
+small.en,clean,en_US-amy-medium,read the briefing,Read the briefing.,True
+small.en,clean,en_US-amy-medium,set the blinding to single blind,Set the blinding to single blind.,True
+small.en,clean,en_US-amy-medium,set minimum age to 18,Set minimum age to 18.,True
+small.en,clean,en_US-amy-medium,show trial visits,Show trial visits.,True
+small.en,clean,en_US-amy-medium,set the number of arms to 3,Set the number of arms to 3.,True
+small.en,clean,en_US-amy-medium,set trial length to 28 weeks,Set trial length to 28 weeks,True
+small.en,clean,en_US-joe-medium,next issue,Next issue.,True
+small.en,clean,en_US-joe-medium,apply all fixes,Apply all fixes,True
+small.en,clean,en_US-joe-medium,mark AGEMAX reviewed,mark AGemax review,False
+small.en,clean,en_US-joe-medium,set the phase to phase three,Set the Phase to Phase 3.,True
+small.en,clean,en_US-joe-medium,set maximum age to 85,Set maximum age to 85.,True
+small.en,clean,en_US-joe-medium,show TE,Joe T.,False
+small.en,clean,en_US-joe-medium,read the briefing,Read the briefing.,True
+small.en,clean,en_US-joe-medium,set the blinding to single blind,Set the blinding to single blind.,True
+small.en,clean,en_US-joe-medium,set minimum age to 18,set minimum age to 18,True
+small.en,clean,en_US-joe-medium,show trial visits,Joe Trial visits.,False
+small.en,clean,en_US-joe-medium,set the number of arms to 3,Set the number of arms to 3.,True
+small.en,clean,en_US-joe-medium,set trial length to 28 weeks,Set trial length to 28 weeks.,True
+small.en,noise 10 dB SNR,en_US-lessac-medium,next issue,next issue,True
+small.en,noise 10 dB SNR,en_US-lessac-medium,apply all fixes,Apply all fixes.,True
+small.en,noise 10 dB SNR,en_US-lessac-medium,mark AGEMAX reviewed,Mark Agent X Reviewed,False
+small.en,noise 10 dB SNR,en_US-lessac-medium,set the phase to phase three,Let's set the phase to phase three.,False
+small.en,noise 10 dB SNR,en_US-lessac-medium,set maximum age to 85,Set maximum age to 85.,True
+small.en,noise 10 dB SNR,en_US-lessac-medium,show TE,Show T.E.,True
+small.en,noise 10 dB SNR,en_US-lessac-medium,read the briefing,Read the briefing.,True
+small.en,noise 10 dB SNR,en_US-lessac-medium,set the blinding to single blind,Set the blinding to single blind.,True
+small.en,noise 10 dB SNR,en_US-lessac-medium,set minimum age to 18,Set minimum age to 18.,True
+small.en,noise 10 dB SNR,en_US-lessac-medium,show trial visits,show trial visits.,True
+small.en,noise 10 dB SNR,en_US-lessac-medium,set the number of arms to 3,Set the number of arms to 3.,True
+small.en,noise 10 dB SNR,en_US-lessac-medium,set trial length to 28 weeks,Set trial length to 28 weeks.,True
+small.en,noise 10 dB SNR,en_US-ryan-medium,next issue,Next issue.,True
+small.en,noise 10 dB SNR,en_US-ryan-medium,apply all fixes,Apply all fixes.,True
+small.en,noise 10 dB SNR,en_US-ryan-medium,mark AGEMAX reviewed,Mark Agemax reviewed.,True
+small.en,noise 10 dB SNR,en_US-ryan-medium,set the phase to phase three,Set the Phase to Phase 3.,True
+small.en,noise 10 dB SNR,en_US-ryan-medium,set maximum age to 85,Set maximum age to 85.,True
+small.en,noise 10 dB SNR,en_US-ryan-medium,show TE,Show to you.,False
+small.en,noise 10 dB SNR,en_US-ryan-medium,read the briefing,Read the briefing.,True
+small.en,noise 10 dB SNR,en_US-ryan-medium,set the blinding to single blind,Set the blinding to single blind.,True
+small.en,noise 10 dB SNR,en_US-ryan-medium,set minimum age to 18,Set minimum age to 18.,True
+small.en,noise 10 dB SNR,en_US-ryan-medium,show trial visits,show trial visits.,True
+small.en,noise 10 dB SNR,en_US-ryan-medium,set the number of arms to 3,Set the number of arms to 3.,True
+small.en,noise 10 dB SNR,en_US-ryan-medium,set trial length to 28 weeks,Set trial length to 28 weeks.,True
+small.en,noise 10 dB SNR,en_US-amy-medium,next issue,Next issue.,True
+small.en,noise 10 dB SNR,en_US-amy-medium,apply all fixes,Apply all fixes,True
+small.en,noise 10 dB SNR,en_US-amy-medium,mark AGEMAX reviewed,Mark HMX Reviewed,False
+small.en,noise 10 dB SNR,en_US-amy-medium,set the phase to phase three,Set the phase to phase 3.,True
+small.en,noise 10 dB SNR,en_US-amy-medium,set maximum age to 85,Set maximum age to 85.,True
+small.en,noise 10 dB SNR,en_US-amy-medium,show TE,Show tea,True
+small.en,noise 10 dB SNR,en_US-amy-medium,read the briefing,Read the briefing.,True
+small.en,noise 10 dB SNR,en_US-amy-medium,set the blinding to single blind,Set the blinding to single blind.,True
+small.en,noise 10 dB SNR,en_US-amy-medium,set minimum age to 18,Set minimum age to 18.,True
+small.en,noise 10 dB SNR,en_US-amy-medium,show trial visits,Show trial visits,True
+small.en,noise 10 dB SNR,en_US-amy-medium,set the number of arms to 3,Set the number of arms to 3.,True
+small.en,noise 10 dB SNR,en_US-amy-medium,set trial length to 28 weeks,Set trial length to 28 weeks.,True
+small.en,noise 10 dB SNR,en_US-joe-medium,next issue,Next issue,True
+small.en,noise 10 dB SNR,en_US-joe-medium,apply all fixes,Apply all fixes,True
+small.en,noise 10 dB SNR,en_US-joe-medium,mark AGEMAX reviewed,mark HMX review,False
+small.en,noise 10 dB SNR,en_US-joe-medium,set the phase to phase three,Set the face to phase 3.,True
+small.en,noise 10 dB SNR,en_US-joe-medium,set maximum age to 85,Set maximum age to 85.,True
+small.en,noise 10 dB SNR,en_US-joe-medium,show TE,Joe T.,False
+small.en,noise 10 dB SNR,en_US-joe-medium,read the briefing,Read the briefing.,True
+small.en,noise 10 dB SNR,en_US-joe-medium,set the blinding to single blind,Set the blinding to single blind.,True
+small.en,noise 10 dB SNR,en_US-joe-medium,set minimum age to 18,7 minimum age to 18.,False
+small.en,noise 10 dB SNR,en_US-joe-medium,show trial visits,show trial visits.,True
+small.en,noise 10 dB SNR,en_US-joe-medium,set the number of arms to 3,Set the number of arms to 3.,True
+small.en,noise 10 dB SNR,en_US-joe-medium,set trial length to 28 weeks,Set trial length to 28 weeks.,True
+small.en,noise 5 dB SNR,en_US-lessac-medium,next issue,Next issue.,True
+small.en,noise 5 dB SNR,en_US-lessac-medium,apply all fixes,...by all fixes.,False
+small.en,noise 5 dB SNR,en_US-lessac-medium,mark AGEMAX reviewed,Mark Agent X Reviewed.,False
+small.en,noise 5 dB SNR,en_US-lessac-medium,set the phase to phase three,Please set the phase to phase 3.,True
+small.en,noise 5 dB SNR,en_US-lessac-medium,set maximum age to 85,and set maximum age to 85.,False
+small.en,noise 5 dB SNR,en_US-lessac-medium,show TE,,False
+small.en,noise 5 dB SNR,en_US-lessac-medium,read the briefing,Read the briefing.,True
+small.en,noise 5 dB SNR,en_US-lessac-medium,set the blinding to single blind,You can set the blinding to single blind.,False
+small.en,noise 5 dB SNR,en_US-lessac-medium,set minimum age to 18,Set minimum age to 18.,True
+small.en,noise 5 dB SNR,en_US-lessac-medium,show trial visits,your trial visits.,False
+small.en,noise 5 dB SNR,en_US-lessac-medium,set the number of arms to 3,We set the number of arms to 3.,False
+small.en,noise 5 dB SNR,en_US-lessac-medium,set trial length to 28 weeks,Set trial length to 28 weeks.,True
+small.en,noise 5 dB SNR,en_US-ryan-medium,next issue,next issue,True
+small.en,noise 5 dB SNR,en_US-ryan-medium,apply all fixes,Apply all fixes.,True
+small.en,noise 5 dB SNR,en_US-ryan-medium,mark AGEMAX reviewed,Mark Agent Max reviews.,False
+small.en,noise 5 dB SNR,en_US-ryan-medium,set the phase to phase three,Set the Phase to Phase 3.,True
+small.en,noise 5 dB SNR,en_US-ryan-medium,set maximum age to 85,Set maximum age to 85.,True
+small.en,noise 5 dB SNR,en_US-ryan-medium,show TE,Show to you.,False
+small.en,noise 5 dB SNR,en_US-ryan-medium,read the briefing,Read the briefing.,True
+small.en,noise 5 dB SNR,en_US-ryan-medium,set the blinding to single blind,Set the blinding to single blind.,True
+small.en,noise 5 dB SNR,en_US-ryan-medium,set minimum age to 18,Set minimum age to 18.,True
+small.en,noise 5 dB SNR,en_US-ryan-medium,show trial visits,show trial visits.,True
+small.en,noise 5 dB SNR,en_US-ryan-medium,set the number of arms to 3,Set the number of arms to 3.,True
+small.en,noise 5 dB SNR,en_US-ryan-medium,set trial length to 28 weeks,Set trial length to 28 weeks.,True
+small.en,noise 5 dB SNR,en_US-amy-medium,next issue,Next issue,True
+small.en,noise 5 dB SNR,en_US-amy-medium,apply all fixes,Apply all fixes,True
+small.en,noise 5 dB SNR,en_US-amy-medium,mark AGEMAX reviewed,Mark H. Maxx Reviewed,False
+small.en,noise 5 dB SNR,en_US-amy-medium,set the phase to phase three,Set the phase to phase 3.,True
+small.en,noise 5 dB SNR,en_US-amy-medium,set maximum age to 85,Set maximum age to 85.,True
+small.en,noise 5 dB SNR,en_US-amy-medium,show TE,Show TV,False
+small.en,noise 5 dB SNR,en_US-amy-medium,read the briefing,Read the briefing.,True
+small.en,noise 5 dB SNR,en_US-amy-medium,set the blinding to single blind,Set the blinding to single blind.,True
+small.en,noise 5 dB SNR,en_US-amy-medium,set minimum age to 18,Set minimum age to 18.,True
+small.en,noise 5 dB SNR,en_US-amy-medium,show trial visits,Show trial visits.,True
+small.en,noise 5 dB SNR,en_US-amy-medium,set the number of arms to 3,Set the number of arms to three.,True
+small.en,noise 5 dB SNR,en_US-amy-medium,set trial length to 28 weeks,Set trial length to 28 weeks.,True
+small.en,noise 5 dB SNR,en_US-joe-medium,next issue,next issue.,True
+small.en,noise 5 dB SNR,en_US-joe-medium,apply all fixes,Apply all fixes.,True
+small.en,noise 5 dB SNR,en_US-joe-medium,mark AGEMAX reviewed,marked HMX with use.,False
+small.en,noise 5 dB SNR,en_US-joe-medium,set the phase to phase three,Set the base to phase 3.,False
+small.en,noise 5 dB SNR,en_US-joe-medium,set maximum age to 85,Set maximum age to 85.,True
+small.en,noise 5 dB SNR,en_US-joe-medium,show TE,Jokie,False
+small.en,noise 5 dB SNR,en_US-joe-medium,read the briefing,Read the briefing.,True
+small.en,noise 5 dB SNR,en_US-joe-medium,set the blinding to single blind,Set the blinding to single blind.,True
+small.en,noise 5 dB SNR,en_US-joe-medium,set minimum age to 18,Is that man a mage?,False
+small.en,noise 5 dB SNR,en_US-joe-medium,show trial visits,go trial visits.,False
+small.en,noise 5 dB SNR,en_US-joe-medium,set the number of arms to 3,Set the number of arms to three.,True
+small.en,noise 5 dB SNR,en_US-joe-medium,set trial length to 28 weeks,Set trial length to 28 weeks.,True

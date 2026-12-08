@@ -1,0 +1,8 @@
+.venv/
+.env
+output/
+__pycache__/
+*.pyc
+models/
+evaluation/results/tmp/
+.pytest_cache/

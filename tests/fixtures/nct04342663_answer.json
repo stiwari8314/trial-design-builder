@@ -1,0 +1,58 @@
+{"studyid":"NCT04342663",
+"TS":[
+{"TSPARMCD":"TITLE","TSPARM":"Trial Title","TSVAL":"A double-blind, placebo-controlled clinical trial of fluvoxamine for symptomatic individuals with COVID-19 infection","TSVALNF":"","src":"A double-blind, placebo-controlled clinical trial of fluvoxamine for symptomatic individuals with COVID-19 infection"},
+{"TSPARMCD":"TPHASE","TSPARM":"Trial Phase Classification","TSVAL":"","TSVALNF":"UNK","src":""},
+{"TSPARMCD":"STYPE","TSPARM":"Study Type","TSVAL":"INTERVENTIONAL","TSVALNF":"","src":"The proposed study is a pragmatic trial that will rapidly deliver drug/placebo and other supplies to (quarantined) patients"},
+{"TSPARMCD":"INDIC","TSPARM":"Trial Disease/Condition Indication","TSVAL":"COVID-19","TSVALNF":"","src":"Proven SARS-CoV-2 positive (per lab or physician report)."},
+{"TSPARMCD":"TRT","TSPARM":"Investigational Therapy or Treatment","TSVAL":"FLUVOXAMINE","TSVALNF":"","src":"Active treatment: start and maintain fluvoxamine 100mg, three times daily."},
+{"TSPARMCD":"RANDOM","TSPARM":"Trial is Randomized","TSVAL":"Y","TSVALNF":"","src":"This study will randomize approximately n=152 participants."},
+{"TSPARMCD":"TBLIND","TSPARM":"Trial Blinding Schema","TSVAL":"DOUBLE BLIND","TSVALNF":"","src":"This study has an initial double-blind phase (to test the drug's effectiveness)"},
+{"TSPARMCD":"TCNTRL","TSPARM":"Control Type","TSVAL":"PLACEBO","TSVALNF":"","src":"(2) Control: placebo, three times daily."},
+{"TSPARMCD":"INTMODEL","TSPARM":"Intervention Model","TSVAL":"PARALLEL","TSVALNF":"","src":"Assignment will be 1:1;"},
+{"TSPARMCD":"NARMS","TSPARM":"Planned Number of Arms","TSVAL":"2","TSVALNF":"","src":"Assignment will be 1:1;"},
+{"TSPARMCD":"PLANSUB","TSPARM":"Planned Number of Subjects","TSVAL":"152","TSVALNF":"","src":"This study will randomize approximately n=152 participants."},
+{"TSPARMCD":"AGEMIN","TSPARM":"Planned Minimum Age of Subjects","TSVAL":"P18Y","TSVALNF":"","src":"men and woman age 18 and older;"},
+{"TSPARMCD":"AGEMAX","TSPARM":"Planned Maximum Age of Subjects","TSVAL":"","TSVALNF":"PINF","src":""},
+{"TSPARMCD":"SEXPOP","TSPARM":"Sex of Participants","TSVAL":"BOTH","TSVALNF":"","src":"Both genders will be enrolled without regard to race, ethnicity, or religion."},
+{"TSPARMCD":"LENGTH","TSPARM":"Trial Length","TSVAL":"P45D","TSVALNF":"","src":"Thus, total study participation is approximately 45 days (15 days randomized, 30 days follow-up)."},
+{"TSPARMCD":"OBJPRIM","TSPARM":"Trial Primary Objective","TSVAL":"To determine whether fluvoxamine prevents clinical worsening (time to clinical worsening) in outpatients with symptomatic COVID-19","TSVALNF":"","src":"the primary endpoint will be a \"time to\" clinical worsening analysis."},
+{"TSPARMCD":"DOSE","TSPARM":"Dose per Administration","TSVAL":"100","TSVALNF":"","src":"start and maintain fluvoxamine 100mg, three times daily."},
+{"TSPARMCD":"DOSU","TSPARM":"Dose Units","TSVAL":"mg","TSVALNF":"","src":"start and maintain fluvoxamine 100mg, three times daily."},
+{"TSPARMCD":"DOSFRQ","TSPARM":"Dosing Frequency","TSVAL":"TID","TSVALNF":"","src":"start and maintain fluvoxamine 100mg, three times daily."}
+],
+"TA":[
+{"ARMCD":"FLUV","ARM":"Fluvoxamine","TAETORD":1,"ETCD":"SCRN","ELEMENT":"Screening","EPOCH":"SCREENING","src":"Participants who qualify after completing all screening assessments will then be sent or provided the study materials."},
+{"ARMCD":"FLUV","ARM":"Fluvoxamine","TAETORD":2,"ETCD":"FLUV","ELEMENT":"Fluvoxamine 100 mg TID","EPOCH":"TREATMENT","src":"This drug vs placebo phase will last approximately 15 days"},
+{"ARMCD":"FLUV","ARM":"Fluvoxamine","TAETORD":3,"ETCD":"OLTAPER","ELEMENT":"Open-label fluvoxamine taper","EPOCH":"OPEN LABEL TREATMENT","src":"will be followed by an open label fluvoxamine phase that will typically last 6-7 days but could last up to 15 days"},
+{"ARMCD":"FLUV","ARM":"Fluvoxamine","TAETORD":4,"ETCD":"FU","ELEMENT":"Follow-up","EPOCH":"FOLLOW-UP","src":"After the randomized phase, all participants will be followed for approximately 30 days to collect clinical data"},
+{"ARMCD":"PBO","ARM":"Placebo","TAETORD":1,"ETCD":"SCRN","ELEMENT":"Screening","EPOCH":"SCREENING","src":"Participants who qualify after completing all screening assessments will then be sent or provided the study materials."},
+{"ARMCD":"PBO","ARM":"Placebo","TAETORD":2,"ETCD":"PBO","ELEMENT":"Placebo TID","EPOCH":"TREATMENT","src":"(2) Control: placebo, three times daily."},
+{"ARMCD":"PBO","ARM":"Placebo","TAETORD":3,"ETCD":"OLTAPER","ELEMENT":"Open-label fluvoxamine taper","EPOCH":"OPEN LABEL TREATMENT","src":"will be followed by an open label fluvoxamine phase that will typically last 6-7 days but could last up to 15 days"},
+{"ARMCD":"PBO","ARM":"Placebo","TAETORD":4,"ETCD":"FU","ELEMENT":"Follow-up","EPOCH":"FOLLOW-UP","src":"After the randomized phase, all participants will be followed for approximately 30 days to collect clinical data"}
+],
+"TE":[
+{"ETCD":"SCRN","ELEMENT":"Screening","TESTRL":"Informed consent","TEENRL":"Randomization","TEDUR":"","src":"After passing an initial prescreening, potential participants will provide informed consent and be administered emailed, phone or videoconference-based screening assessments"},
+{"ETCD":"FLUV","ELEMENT":"Fluvoxamine 100 mg TID","TESTRL":"First dose of randomized study drug","TEENRL":"End of randomized phase","TEDUR":"P15D","src":"This drug vs placebo phase will last approximately 15 days"},
+{"ETCD":"PBO","ELEMENT":"Placebo TID","TESTRL":"First dose of randomized study drug","TEENRL":"End of randomized phase","TEDUR":"P15D","src":"This drug vs placebo phase will last approximately 15 days"},
+{"ETCD":"OLTAPER","ELEMENT":"Open-label fluvoxamine taper","TESTRL":"End of randomized phase","TEENRL":"Discontinuation of fluvoxamine","TEDUR":"6-7 days","src":"100mg two times daily for 3 days, then 50mg two times daily for 3 days, then discontinue."},
+{"ETCD":"FU","ELEMENT":"Follow-up","TESTRL":"End of randomized phase","TEENRL":"Approximately 30 days later","TEDUR":"P30D","src":"all participants will be followed for approximately 30 days to collect clinical data"}
+],
+"TV":[
+{"VISITNUM":1,"VISIT":"SCREENING","VISITDY":null,"TVSTRL":"Remote screening assessments before randomization","src":"be administered emailed, phone or videoconference-based screening assessments by trained research staff"},
+{"VISITNUM":2,"VISIT":"BASELINE","VISITDY":1,"TVSTRL":"Day 1, baseline vital signs and symptoms","src":"Baseline: vital signs (pulse, blood pressure, temperature), O2 saturation, weight and height, symptoms and symptomatic severity."},
+{"VISITNUM":3,"VISIT":"END OF RANDOMIZED PHASE","VISITDY":15,"TVSTRL":"Approximately Day 15","src":"This drug vs placebo phase will last approximately 15 days"},
+{"VISITNUM":4,"VISIT":"END OF STUDY","VISITDY":45,"TVSTRL":"Approximately Day 45","src":"Thus, total study participation is approximately 45 days"}
+],
+"TI":[
+{"IETESTCD":"INCL01","IETEST":"Men and women age 18 and older","IECAT":"INCLUSION","src":"men and woman age 18 and older;"},
+{"IETESTCD":"INCL02","IETEST":"Outpatients living in the community","IECAT":"INCLUSION","src":"Outpatients (living in the community)"},
+{"IETESTCD":"INCL03","IETEST":"Proven SARS-CoV-2 positive per lab or physician report","IECAT":"INCLUSION","src":"Proven SARS-CoV-2 positive (per lab or physician report)."},
+{"IETESTCD":"INCL04","IETEST":"Currently symptomatic with one or more COVID-19 symptoms","IECAT":"INCLUSION","src":"Currently symptomatic with one or more of one or more of the following symptoms"},
+{"IETESTCD":"INCL05","IETEST":"Able to provide informed consent","IECAT":"INCLUSION","src":"Able to provide informed consent."},
+{"IETESTCD":"EXCL01","IETEST":"Illness severe enough to require hospitalization or already meeting the primary endpoint","IECAT":"EXCLUSION","src":"Illness severe enough to require hospitalization or already meeting study's primary endpoint for clinical worsening."},
+{"IETESTCD":"EXCL02","IETEST":"Unstable medical comorbidities","IECAT":"EXCLUSION","src":"Unstable medical comorbidities including, but not limited to"},
+{"IETESTCD":"EXCL03","IETEST":"Immunocompromised","IECAT":"EXCLUSION","src":"Immunocompromised (solid organ transplant, BMT, AIDS, on biologics and/or high dose steroids"},
+{"IETESTCD":"EXCL04","IETEST":"Already enrolled in another COVID-19 clinical trial","IECAT":"EXCLUSION","src":"Already enrolled in another COVID 19 clinical trial"},
+{"IETESTCD":"EXCL05","IETEST":"Unable to provide informed consent","IECAT":"EXCLUSION","src":"Unable to provide informed consent (eg moderate-severe dementia diagnosis)"},
+{"IETESTCD":"EXCL06","IETEST":"Unable to perform the study procedures","IECAT":"EXCLUSION","src":"Unable to perform the study procedures"}
+]}

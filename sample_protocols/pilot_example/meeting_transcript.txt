@@ -1,0 +1,7 @@
+[00:00] Study lead: Thanks, everyone. Let's confirm the design changes for the protocol amendment.
+[00:14] Statistician: For safety, we agreed to add a two-week safety follow-up after the last dose, for all three arms.
+[00:33] Medical monitor: On eligibility, we're adding an upper age limit, so the maximum age is now 85 years.
+[00:52] Data manager: The follow-up visit will be at Week 28, Day 197, plus or minus three days.
+[01:10] Study lead: Right, so the total time on study goes from 26 to 28 weeks.
+[01:24] Statistician: Nothing changes for screening or the dose levels.
+[01:31] Study lead: Good. I'll circulate the amendment draft on Monday.

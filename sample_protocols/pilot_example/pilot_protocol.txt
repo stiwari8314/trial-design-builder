@@ -1,0 +1,38 @@
+# 1. Synopsis
+Study title: Safety and Efficacy of the Xanomeline Transdermal Therapeutic System (TTS) in Patients with Mild to Moderate Alzheimer's Disease.
+Phase: Phase II.
+Indication: Mild to moderate Alzheimer's disease.
+Investigational product: Xanomeline TTS.
+Planned enrollment: Approximately 300 patients will be randomized at about 17 investigative sites.
+Primary objective: To determine whether xanomeline TTS improves cognition and global function compared with placebo, as measured by the ADAS-Cog (11) and the CIBIC+ at Week 24.
+# 2. Study design
+This is a multicenter, randomized, double-blind, placebo-controlled, parallel-group study.
+After a screening period of up to 2 weeks, eligible patients will be randomized in a 1:1:1 ratio to one of three treatment arms: placebo, xanomeline TTS 54 mg, or xanomeline TTS 81 mg.
+Patients randomized to the 81 mg arm will receive 54 mg for the first 2 weeks and 81 mg from Week 2 through Week 26.
+Study drug is applied as a transdermal patch once daily. The double-blind treatment period lasts 26 weeks.
+Both male and female patients may enroll.
+# 3. Schedule of visits
+- Visit 1, Screening: Day -14 to Day -1.
+- Visit 2, Baseline: Day 1 (first dose).
+- Visit 3, Week 2: Day 15 (±3 days).
+- Visit 4, Week 4: Day 29 (±3 days).
+- Visit 5, Week 6: Day 43 (±3 days).
+- Visit 6, Week 8: Day 57 (±3 days).
+- Visit 7, Week 12: Day 85 (±3 days).
+- Visit 8, Week 16: Day 113 (±3 days).
+- Visit 9, Week 20: Day 141 (±3 days).
+- Visit 10, Week 24: Day 169 (±3 days).
+- Visit 11, Week 26: Day 183 (±3 days), end of treatment.
+# 4. Eligibility
+## Inclusion criteria
+- Males and postmenopausal females at least 50 years of age.
+- Diagnosis of probable Alzheimer's disease according to NINCDS/ADRDA criteria.
+- Mini-Mental State Examination (MMSE) score of 10 to 23 at screening.
+- Hachinski Ischemic Score of 4 or less.
+- CNS imaging (CT or MRI) within the past year compatible with Alzheimer's disease.
+- A reliable caregiver who will accompany the patient to study visits.
+## Exclusion criteria
+- Previous participation in a xanomeline study.
+- Serious illness that could prevent completion of the study.
+- Use of cholinesterase inhibitors within 30 days before screening.
+- History of skin conditions that could interfere with patch application or assessment.

@@ -1,0 +1,19 @@
+whisper,audio,meeting,seconds,wer,decision quotes kept,decisions,turns heard,turns
+base.en,clean,example,39.8,0.0,2,4,9,7
+base.en,clean,dose change,30.7,0.027,4,4,5,6
+base.en,clean,eligibility,20.2,0.091,2,3,5,5
+base.en,noise 10 dB SNR,example,39.5,0.011,2,4,9,7
+base.en,noise 10 dB SNR,dose change,31.1,0.04,4,4,5,6
+base.en,noise 10 dB SNR,eligibility,20.0,0.091,2,3,5,5
+base.en,noise 5 dB SNR,example,39.8,0.033,2,4,8,7
+base.en,noise 5 dB SNR,dose change,31.2,0.107,1,4,5,6
+base.en,noise 5 dB SNR,eligibility,20.0,0.068,2,3,5,5
+small.en,clean,example,40.1,0.0,3,4,8,7
+small.en,clean,dose change,31.0,0.08,2,4,4,6
+small.en,clean,eligibility,20.3,0.023,3,3,5,5
+small.en,noise 10 dB SNR,example,39.8,0.0,3,4,8,7
+small.en,noise 10 dB SNR,dose change,31.1,0.027,4,4,4,6
+small.en,noise 10 dB SNR,eligibility,20.0,0.0,3,3,5,5
+small.en,noise 5 dB SNR,example,39.6,0.022,2,4,8,7
+small.en,noise 5 dB SNR,dose change,30.9,0.04,3,4,5,6
+small.en,noise 5 dB SNR,eligibility,20.3,0.0,3,3,5,5

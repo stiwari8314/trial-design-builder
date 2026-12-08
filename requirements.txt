@@ -1,0 +1,19 @@
+anthropic>=2.7
+pdfplumber>=0.11
+pandas>=2.2
+pyreadstat>=1.2
+openpyxl>=3.1
+streamlit>=1.50
+fastapi>=0.110
+uvicorn>=0.30
+python-multipart>=0.0.9
+pytest>=8
+httpx>=0.27
+# visual and aural steps
+pymupdf>=1.24
+numpy>=1.26
+faster-whisper>=1.1
+piper-tts>=1.3
+# evaluation
+jiwer>=3.0
+matplotlib>=3.8

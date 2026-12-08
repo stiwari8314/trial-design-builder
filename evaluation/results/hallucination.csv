@@ -1,0 +1,24 @@
+protocol,kind,cases,caught,rate
+CDISC pilot (example),untouched rows: quote check (false alarms),52,0,0.0
+CDISC pilot (example),untouched rows: value check (flags to review),52,0,0.0
+CDISC pilot (example),invented quote,52,52,1.0
+CDISC pilot (example),number changed in quote,34,34,1.0
+CDISC pilot (example),word changed in quote,26,26,1.0
+CDISC pilot (example),paraphrased quote,50,50,1.0
+CDISC pilot (example),"wrong value, real quote",20,16,0.8
+NCT04342663 (real PDF),untouched rows: quote check (false alarms),45,0,0.0
+NCT04342663 (real PDF),untouched rows: value check (flags to review),45,1,0.022
+NCT04342663 (real PDF),invented quote,45,45,1.0
+NCT04342663 (real PDF),number changed in quote,29,29,1.0
+NCT04342663 (real PDF),word changed in quote,17,17,1.0
+NCT04342663 (real PDF),paraphrased quote,41,41,1.0
+NCT04342663 (real PDF),"wrong value, real quote",15,12,0.8
+"ORION-1 (real, Amendment 3)",untouched rows: quote check (false alarms),120,0,0.0
+"ORION-1 (real, Amendment 3)",untouched rows: value check (flags to review),120,1,0.008
+"ORION-1 (real, Amendment 3)",invented quote,120,120,1.0
+"ORION-1 (real, Amendment 3)",number changed in quote,101,101,1.0
+"ORION-1 (real, Amendment 3)",word changed in quote,26,26,1.0
+"ORION-1 (real, Amendment 3)",paraphrased quote,89,89,1.0
+"ORION-1 (real, Amendment 3)","wrong value, real quote",41,36,0.878
+Example meeting,real decision quotes (false alarms),4,0,0.0
+Example meeting,invented decision quotes,6,6,1.0

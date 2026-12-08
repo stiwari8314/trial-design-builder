@@ -1,0 +1,100 @@
+{
+ "figure": "Study schema: up to 2 weeks of screening, randomization 1:1:1 to three arms treated for 26 weeks, then a 2-week safety follow-up in every arm.",
+ "arms": [
+  {
+   "arm": "Placebo patch, once daily",
+   "armcd": "Pbo",
+   "elements": [
+    {
+     "element": "Screening",
+     "etcd": "SCRN",
+     "epoch": "SCREENING",
+     "duration": ""
+    },
+    {
+     "element": "Placebo",
+     "etcd": "PBO",
+     "epoch": "TREATMENT",
+     "duration": "P26W"
+    },
+    {
+     "element": "Safety follow-up",
+     "etcd": "",
+     "new_etcd": "FU",
+     "epoch": "FOLLOW-UP",
+     "duration": "P2W"
+    }
+   ]
+  },
+  {
+   "arm": "Xanomeline TTS 54 mg, once daily",
+   "armcd": "Xan_Lo",
+   "elements": [
+    {
+     "element": "Screening",
+     "etcd": "SCRN",
+     "epoch": "SCREENING",
+     "duration": ""
+    },
+    {
+     "element": "Xanomeline 54 mg",
+     "etcd": "X54",
+     "epoch": "TREATMENT",
+     "duration": "P26W"
+    },
+    {
+     "element": "Safety follow-up",
+     "etcd": "",
+     "new_etcd": "FU",
+     "epoch": "FOLLOW-UP",
+     "duration": "P2W"
+    }
+   ]
+  },
+  {
+   "arm": "Xanomeline TTS 81 mg, once daily",
+   "armcd": "Xan_Hi",
+   "elements": [
+    {
+     "element": "Screening",
+     "etcd": "SCRN",
+     "epoch": "SCREENING",
+     "duration": ""
+    },
+    {
+     "element": "Xanomeline 54 mg",
+     "etcd": "X54",
+     "epoch": "TREATMENT",
+     "duration": "P2W"
+    },
+    {
+     "element": "Xanomeline 81 mg",
+     "etcd": "X81",
+     "epoch": "TREATMENT",
+     "duration": "P24W"
+    },
+    {
+     "element": "Safety follow-up",
+     "etcd": "",
+     "new_etcd": "FU",
+     "epoch": "FOLLOW-UP",
+     "duration": "P2W"
+    }
+   ]
+  }
+ ],
+ "differences": [
+  {
+   "severity": "error",
+   "text": "The schema shows a 2-week safety follow-up after treatment in all three arms. TA and TE have no follow-up element, and the generated diagram ends at Week 26."
+  },
+  {
+   "severity": "review",
+   "text": "The schema's time axis runs to Week 28, but TS LENGTH is P26W. Check whether the trial length should include follow-up."
+  },
+  {
+   "severity": "review",
+   "text": "In the high-dose arm the 54 mg period lasts 2 weeks (Week 0-2). TE X54 has no TEDUR because the low-dose arm uses the same element for 26 weeks, which is consistent with the figure."
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 310" width="720" height="310" font-family="Georgia, 'Times New Roman', serif" font-size="13">
+<rect width="720" height="310" fill="#fff"/><text x="20" y="26" font-weight="bold" font-size="14" fill="#000">Figure 1. Study schema</text>
+<defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#000"/></marker></defs>
+<g fill="none" stroke="#000" stroke-width="1.2"><rect x="20" y="50" width="120" height="200"/><rect x="210" y="62" width="340" height="44"/><rect x="210" y="128" width="340" height="44"/><rect x="210" y="194" width="62" height="44"/><rect x="272" y="194" width="278" height="44"/><rect x="580" y="50" width="120" height="200"/></g>
+<g stroke="#000" stroke-width="1.2" fill="none" marker-end="url(#m)"><path d="M140,150 L160,150"/><path d="M188,150 L208,84"/><path d="M188,150 L208,150"/><path d="M188,150 L208,216"/><path d="M550,84 L578,84"/><path d="M550,150 L578,150"/><path d="M550,216 L578,216"/></g>
+<circle cx="174" cy="150" r="14" fill="#fff" stroke="#000" stroke-width="1.2"/><text x="174" y="155" text-anchor="middle" font-weight="bold">R</text><text x="174" y="182" text-anchor="middle" font-size="11">1:1:1</text>
+<text x="80" y="145" text-anchor="middle">Screening</text><text x="80" y="163" text-anchor="middle" font-size="11">up to 2 weeks</text>
+<text x="380" y="89" text-anchor="middle">Placebo patch, once daily</text><text x="380" y="155" text-anchor="middle">Xanomeline TTS 54 mg, once daily</text>
+<text x="241" y="213" text-anchor="middle" font-size="11">54 mg</text><text x="241" y="228" text-anchor="middle" font-size="10">Wk 0-2</text><text x="411" y="221" text-anchor="middle">Xanomeline TTS 81 mg, once daily</text>
+<text x="640" y="145" text-anchor="middle">Safety follow-up</text><text x="640" y="163" text-anchor="middle" font-size="11">2 weeks</text>
+<g stroke="#000"><line x1="20" y1="272" x2="700" y2="272"/><line x1="20" y1="268" x2="20" y2="276"/><line x1="210" y1="268" x2="210" y2="276"/><line x1="272" y1="268" x2="272" y2="276"/><line x1="550" y1="268" x2="550" y2="276"/><line x1="700" y1="268" x2="700" y2="276"/></g>
+<g font-size="11" text-anchor="middle" fill="#000"><text x="20" y="292">Week -2</text><text x="210" y="292">0</text><text x="272" y="292">2</text><text x="550" y="292">26</text><text x="700" y="292">28</text></g>
+<text x="380" y="40" text-anchor="middle" font-size="12" font-style="italic">Double-blind treatment, 26 weeks</text></svg>
