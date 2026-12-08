@@ -10,6 +10,8 @@ Every value cites its source (a protocol quote, a figure, or a meeting time stam
 
 CSC578 Generative AI Project, Sachin Tiwari.
 
+**Live app:** https://trial-design-builder-sachin.streamlit.app/ (runs the example study offline with saved answers; no login or API key needed)
+
 ## Quick start
 
 ```bash
